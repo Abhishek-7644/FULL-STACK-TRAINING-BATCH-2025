@@ -1,0 +1,535 @@
+
+.fiama-locations-page {
+  background: #fff;
+  color: #071c1f;
+}
+
+/* Breadcrumb */
+.fiama-location-breadcrumb {
+  padding: 45px 0 35px;
+  background: #f7f7f7;
+}
+
+.fiama-location-breadcrumb h1 {
+  margin: 0 0 12px;
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.fiama-location-breadcrumb-links {
+  color: #888;
+  font-size: 14px;
+}
+
+.fiama-location-breadcrumb-links a {
+  color: #888;
+  text-decoration: none;
+}
+
+.fiama-location-breadcrumb-links a:hover {
+  color: #be5b68;
+}
+
+.fiama-location-breadcrumb-links span {
+  margin: 0 10px;
+}
+
+/* Map */
+.fiama-map-section {
+  padding: 0;
+}
+
+.fiama-map-frame {
+  width: 100%;
+  height: 390px;
+  overflow: hidden;
+}
+
+.fiama-map-frame iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+/* Nearby locations */
+.fiama-nearby-section {
+  padding: 55px 0 70px;
+}
+
+.fiama-nearby-title {
+  margin-bottom: 25px;
+  font-size: 48px;
+  line-height: 1.2;
+  font-weight: 700;
+  color: #071c1f;
+}
+
+.fiama-nearby-title span {
+  color: #be5b68;
+}
+
+/* State selection pink strip */
+.fiama-state-filter {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  min-height: 120px;
+  padding: 25px 35px;
+  margin-bottom: 55px;
+  background: #be5b68;
+}
+
+.fiama-state-filter label {
+  margin: 0;
+  color: #fff;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.fiama-state-filter select {
+  width: 225px;
+  min-height: 48px;
+  border: 0;
+  border-radius: 0;
+  background-color: #fff;
+  color: #777;
+  box-shadow: none;
+}
+
+/* State heading */
+.fiama-location-group {
+  margin-bottom: 55px;
+}
+
+.fiama-state-heading {
+  padding: 12px 22px;
+  margin-bottom: 28px;
+  background: #be5b68;
+  color: #fff;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+/* Location card */
+.fiama-location-card {
+  height: 100%;
+  padding: 8px;
+  border: 1px solid #f1eeee !important;
+  border-radius: 0 !important;
+  background: #fff;
+  box-shadow: 0 3px 18px rgba(0, 0, 0, 0.035);
+  transition: all 0.3s ease;
+}
+
+.fiama-location-card:hover {
+  transform: translateY(-6px);
+  border-color: #e8c4c9 !important;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.09);
+}
+
+.fiama-location-card .card-body {
+  padding: 18px 16px;
+}
+
+.fiama-location-name {
+  margin-bottom: 20px;
+  color: #bd7a80;
+  font-size: 19px;
+  font-weight: 500;
+}
+
+/* Address and phone rows */
+.fiama-location-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 13px;
+  min-height: 36px;
+}
+
+.fiama-location-info p,
+.fiama-location-info a {
+  margin: 0;
+  color: #666;
+  font-size: 14px;
+  line-height: 1.5;
+  text-decoration: none;
+}
+
+.fiama-location-info a:hover {
+  color: #be5b68;
+}
+
+.fiama-location-icon {
+  display: inline-flex;
+  flex: 0 0 32px;
+  width: 32px;
+  height: 32px;
+  align-items: center;
+  justify-content: center;
+  background: #be5b68;
+  color: #fff;
+  font-size: 14px;
+  transition: background 0.3s ease;
+}
+
+.fiama-location-card:hover .fiama-location-icon {
+  background: #071c1f;
+}
+
+/* Card buttons */
+.fiama-location-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 22px;
+  padding-top: 14px;
+  border-top: 1px solid #f1eeee;
+}
+
+.fiama-location-btn {
+  display: inline-flex !important;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 2px !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  color: #555 !important;
+  font-size: 11px !important;
+  text-decoration: none;
+  box-shadow: none !important;
+  transition: color 0.3s ease;
+}
+
+.fiama-location-btn:hover {
+  color: #be5b68 !important;
+}
+
+.fiama-location-btn svg {
+  font-size: 11px;
+}
+
+/* Responsive */
+@media (max-width: 767px) {
+  .fiama-location-breadcrumb {
+    padding: 35px 0;
+  }
+
+  .fiama-location-breadcrumb h1 {
+    font-size: 25px;
+  }
+
+  .fiama-map-frame {
+    height: 300px;
+  }
+
+  .fiama-nearby-section {
+    padding: 40px 0;
+  }
+
+  .fiama-nearby-title {
+    font-size: 32px;
+  }
+
+  .fiama-state-filter {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+    min-height: auto;
+    padding: 22px;
+  }
+
+  .fiama-state-filter select {
+    width: 100%;
+  }
+
+  .fiama-location-actions {
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    gap: 18px;
+  }
+}
+
+.fiama-locations-page {
+  background: #fff;
+  color: #071c1f;
+}
+
+/* BREADCRUMB */
+.fiama-location-breadcrumb {
+  padding: 45px 0 35px;
+  background: #f7f7f7;
+}
+
+.fiama-location-breadcrumb h1 {
+  margin: 0 0 12px;
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.fiama-location-breadcrumb-links {
+  color: #888;
+  font-size: 14px;
+}
+
+.fiama-location-breadcrumb-links a {
+  color: #888;
+  text-decoration: none;
+}
+
+.fiama-location-breadcrumb-links a:hover {
+  color: #be5b68;
+}
+
+.fiama-location-breadcrumb-links span {
+  margin: 0 10px;
+}
+
+/* GOOGLE MAP */
+.fiama-map-section {
+  padding: 0;
+}
+
+.fiama-map-frame {
+  width: 100%;
+  height: 390px;
+  overflow: hidden;
+}
+
+.fiama-map-frame iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+/* NEARBY LOCATION SECTION */
+.fiama-nearby-section {
+  padding: 55px 0 70px;
+}
+
+.fiama-nearby-title {
+  margin-bottom: 25px;
+  font-size: 48px;
+  line-height: 1.2;
+  font-weight: 700;
+  color: #071c1f;
+}
+
+.fiama-nearby-title span {
+  color: #be5b68;
+}
+
+/* STATE FILTER */
+.fiama-state-filter {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  min-height: 120px;
+  padding: 25px 35px;
+  margin-bottom: 55px;
+  background: #be5b68;
+}
+
+.fiama-state-filter label {
+  margin: 0;
+  color: #fff;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.fiama-state-filter select {
+  width: 225px;
+  min-height: 48px;
+  border: 0;
+  border-radius: 0;
+  background-color: #fff;
+  color: #777;
+  box-shadow: none;
+}
+
+/* STATE HEADING */
+.fiama-location-group {
+  margin-bottom: 55px;
+}
+
+.fiama-state-heading {
+  padding: 12px 22px;
+  margin-bottom: 28px;
+  background: #be5b68;
+  color: #fff;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+/* LOCATION CARD */
+.fiama-location-card {
+  height: 100%;
+  padding: 8px;
+  border: 1px solid #f1eeee !important;
+  border-radius: 0 !important;
+  background: #fff;
+  box-shadow: 0 3px 18px rgba(0, 0, 0, 0.035);
+  transition: all 0.3s ease;
+}
+
+.fiama-location-card:hover {
+  transform: translateY(-6px);
+  border-color: #e8c4c9 !important;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.09);
+}
+
+.fiama-location-card .card-body {
+  padding: 18px 16px;
+}
+
+.fiama-location-name {
+  margin-bottom: 20px;
+  color: #bd7a80;
+  font-size: 19px;
+  font-weight: 500;
+}
+
+/* ADDRESS AND PHONE */
+.fiama-location-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 13px;
+  min-height: 36px;
+}
+
+.fiama-location-info p,
+.fiama-location-info a {
+  margin: 0;
+  color: #666;
+  font-size: 14px;
+  line-height: 1.5;
+  text-decoration: none;
+}
+
+.fiama-location-info a:hover {
+  color: #be5b68;
+}
+
+.fiama-location-icon {
+  display: inline-flex;
+  flex: 0 0 32px;
+  width: 32px;
+  height: 32px;
+  align-items: center;
+  justify-content: center;
+  background: #be5b68;
+  color: #fff;
+  font-size: 14px;
+  transition: background 0.3s ease;
+}
+
+.fiama-location-card:hover .fiama-location-icon {
+  background: #071c1f;
+}
+
+/* CARD BUTTONS */
+.fiama-location-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 22px;
+  padding-top: 14px;
+  border-top: 1px solid #f1eeee;
+}
+
+.fiama-location-btn {
+  display: inline-flex !important;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 2px !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  color: #555 !important;
+  font-size: 11px !important;
+  text-decoration: none;
+  box-shadow: none !important;
+  transition: color 0.3s ease;
+}
+
+.fiama-location-btn:hover {
+  color: #be5b68 !important;
+}
+
+.fiama-location-btn svg {
+  font-size: 11px;
+}
+
+/* BRAND LOGO CAROUSEL */
+.fiama-locations-page .ltn__brand-logo-area {
+  overflow: hidden;
+}
+
+.fiama-locations-page .ltn__brand-logo-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 75px;
+  padding: 5px 15px;
+}
+
+.fiama-locations-page .ltn__brand-logo-item img {
+  display: block;
+  width: 100%;
+  max-width: 150px;
+  max-height: 65px;
+  object-fit: contain;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.fiama-locations-page .ltn__brand-logo-item:hover img {
+  transform: scale(1.08);
+  opacity: 0.75;
+}
+
+/* RESPONSIVE */
+@media (max-width: 767px) {
+  .fiama-location-breadcrumb {
+    padding: 35px 0;
+  }
+
+  .fiama-location-breadcrumb h1 {
+    font-size: 25px;
+  }
+
+  .fiama-map-frame {
+    height: 300px;
+  }
+
+  .fiama-nearby-section {
+    padding: 40px 0;
+  }
+
+  .fiama-nearby-title {
+    font-size: 32px;
+  }
+
+  .fiama-state-filter {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+    min-height: auto;
+    padding: 22px;
+  }
+
+  .fiama-state-filter select {
+    width: 100%;
+  }
+
+  .fiama-location-actions {
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    gap: 18px;
+  }
+}

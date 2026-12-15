@@ -1,0 +1,483 @@
+.ltn__slide-item-3 .slide-item-img {
+  width: 45%;
+  height: 70%;
+  right: 60px;
+  bottom: 50px;
+  overflow: hidden;
+}
+.ltn__slide-item-3 .slide-item-img img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+@media (max-width: 991px) {
+  .ltn__slide-item-3 .slide-item-img {
+    width: 100%;
+    height: auto;
+    right: auto;
+    bottom: auto;
+  }
+  .ltn__slide-item-3 .slide-item-img img {
+    height: auto;
+    object-fit: contain;
+  }
+}
+.home-one-carousel {
+  position: relative;
+}
+.home-one-carousel .carousel-control-prev,
+.home-one-carousel .carousel-control-next {
+  width: 45px;
+  height: 45px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: #fff;
+  border: 1px solid #e5e5e5;
+  border-radius: 50%;
+  opacity: 1;
+}
+.home-one-carousel .carousel-control-prev {
+  left: 20px;
+}
+.home-one-carousel .carousel-control-next {
+  right: 20px;
+}
+.home-one-carousel .carousel-control-prev-icon,
+.home-one-carousel .carousel-control-next-icon {
+  filter: invert(1);
+}
+.home-one-carousel .carousel-indicators {
+  bottom: 15px;
+}
+.home-one-carousel .carousel-item {
+  min-height: 520px;
+}
+@media (max-width: 767px) {
+  .home-one-carousel .carousel-item {
+    min-height: 400px;
+  }
+  .home-one-carousel .carousel-control-prev {
+    left: 5px;
+  }
+  .home-one-carousel .carousel-control-next {
+    right: 5px;
+  }
+}
+.home-one-carousel .home-carousel-arrow {
+  color: #333;
+  font-size: 32px;
+  line-height: 1;
+  font-weight: 400;
+}
+.home-one-carousel .carousel-control-prev,
+.home-one-carousel .carousel-control-next {
+  z-index: 5;
+}
+.home-two-carousel .carousel-indicators {
+  position: relative;
+  margin: 0;
+  padding: 18px 0;
+  gap: 8px;
+}
+.home-two-carousel .carousel-indicators [data-bs-target] {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  border: 0;
+  background-color: #c5c5c5;
+  opacity: 1;
+  margin: 0 3px;
+}
+.home-two-carousel .carousel-indicators .active {
+  background-color: #a749ff;
+}
+.home-two-carousel {
+  position: relative;
+  padding-bottom: 40px;
+}
+.home-two-carousel .carousel-indicators {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  margin: 0;
+  padding: 0;
+  gap: 8px;
+}
+/* React Icons: hide default Bootstrap indicators */
+.ltn__main-menu .dropdown-toggle::after,
+.ltn__utilize-mobile-menu .accordion-button::after,
+.ltn__faq-area .accordion-button::after {
+  display: none !important;
+}
+.ltn__main-menu .dropdown-toggle svg,
+.ltn__utilize-mobile-menu .accordion-button svg,
+.ltn__utilize-mobile-menu .offcanvas-header svg {
+  display: inline-block;
+  vertical-align: middle;
+}
+.ltn__utilize-mobile-menu .offcanvas-header .btn,
+.ltn__utilize-cart-menu .offcanvas-header .btn {
+  color: inherit;
+  text-decoration: none;
+  font-size: 22px;
+}
+.home-one-carousel .home-carousel-arrow {
+  color: #333;
+  width: 22px;
+  height: 22px;
+}
+/* Home 1 - responsive Swiper sliders */
+.home-product-swiper,
+.home-news-swiper,
+.home-brand-swiper {
+  width: 100%;
+  overflow: hidden;
+}
+.home-product-swiper .swiper-slide {
+  height: auto;
+}
+.home-product-swiper .swiper-slide > .col-lg-3,
+.home-product-swiper .swiper-slide > .col-md-4,
+.home-product-swiper .swiper-slide > .col-sm-6,
+.home-product-swiper .swiper-slide > .col-6 {
+  width: 100%;
+  max-width: 100%;
+  flex: 0 0 100%;
+  padding-left: 0;
+  padding-right: 0;
+}
+.home-product-swiper .swiper-button-prev,
+.home-product-swiper .swiper-button-next,
+.home-news-swiper .swiper-button-prev,
+.home-news-swiper .swiper-button-next {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: #fff;
+  border: 1px solid #e5e5e5;
+  color: #333;
+}
+.home-product-swiper .swiper-button-prev::after,
+.home-product-swiper .swiper-button-next::after,
+.home-news-swiper .swiper-button-prev::after,
+.home-news-swiper .swiper-button-next::after {
+  font-size: 16px;
+  font-weight: 700;
+}
+.home-product-swiper .swiper-pagination,
+.home-news-swiper .swiper-pagination {
+  position: relative;
+  margin-top: 20px;
+}
+.home-product-swiper .swiper-pagination-bullet,
+.home-news-swiper .swiper-pagination-bullet {
+  width: 9px;
+  height: 9px;
+}
+.home-brand-swiper .swiper-slide {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.home-brand-swiper .ltn__brand-logo-item {
+  width: 100%;
+  max-width: 160px;
+  margin: 0 auto;
+}
+.home-brand-swiper .ltn__brand-logo-item .ratio {
+  width: 100%;
+}
+@media (max-width: 767px) {
+  .home-product-swiper .swiper-button-prev,
+  .home-product-swiper .swiper-button-next,
+  .home-news-swiper .swiper-button-prev,
+  .home-news-swiper .swiper-button-next {
+    display: none;
+  }
+}
+/* ===== FIAMA HOME STYLE 1 PRODUCT FIXES ===== */
+.ltn__product-item {
+    height: 100%;
+    overflow: visible;
+}
+.ltn__product-item .product-img {
+    position: relative;
+    overflow: hidden;
+}
+.ltn__product-item .product-img .ratio {
+    aspect-ratio: 1 / 1;
+    width: 100%;
+    background: #fff;
+}
+.ltn__product-item .product-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+.ltn__product-item .product-info {
+    padding: 15px 8px;
+}
+.ltn__product-item .product-title {
+    font-size: 15px;
+    line-height: 1.5;
+    margin-bottom: 7px;
+}
+.ltn__product-item .product-price {
+    font-size: 16px;
+}
+/* Keep hover actions hidden until card hover */
+.ltn__product-item .product-hover-action-2 {
+    opacity: 0;
+    visibility: hidden;
+    transition: all .25s ease;
+}
+.ltn__product-item:hover .product-hover-action-2 {
+    opacity: 1;
+    visibility: visible;
+}
+/* Apply same base style to links and buttons */
+.ltn__product-item .product-hover-action li a,
+.ltn__product-item .product-hover-action li button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 50px;
+    height: 100%;
+    background: var(--ltn__body-color);
+    color: #fff;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background .2s ease, color .2s ease;
+}
+/* Pink only on the hovered action */
+.ltn__product-item .product-hover-action li:hover a,
+.ltn__product-item .product-hover-action li:hover button {
+    background: var(--ltn__secondary-color);
+    color: #fff;
+}
+.ltn__product-item .product-hover-action li button svg,
+.ltn__product-item .product-hover-action li a svg {
+    width: 18px;
+    height: 18px;
+}
+@media (max-width: 767px) {
+    .ltn__product-item .product-info {
+        padding: 10px 4px;
+    }
+    .ltn__product-item .product-title {
+        font-size: 13px;
+    }
+    .ltn__product-item .product-price {
+        font-size: 14px;
+    }
+}
+/* ===== END FIAMA PRODUCT FIXES ===== */
+
+/* FIAMA PRODUCT ACTION BUTTON LAYOUT */
+.ltn__product-item .fiama-product-actions {
+  display: grid !important;
+  grid-template-columns: 50px minmax(100px, 1fr) 50px !important;
+  gap: 5px !important;
+  width: 100% !important;
+  align-items: stretch !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+.ltn__product-item .fiama-product-actions > li {
+  display: block !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+.ltn__product-item .fiama-product-actions > li > a,
+.ltn__product-item .fiama-product-actions > li > button {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 100% !important;
+  height: 50px !important;
+  min-height: 50px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: #f5f5f5 !important;
+  color: #555 !important;
+  text-decoration: none !important;
+}
+.ltn__product-item .fiama-product-actions .fiama-action-cart > button {
+  background: #c0c0c0 !important;
+  color: #fff !important;
+  font-size: 14px !important;
+  font-weight: 500 !important;
+  transition: background .25s ease !important;
+}
+.ltn__product-item .fiama-product-actions .fiama-action-cart:hover > button {
+  background: #e55472 !important;
+  color: #fff !important;
+}
+.ltn__product-item .fiama-product-actions .fiama-action-search:hover > a,
+.ltn__product-item .fiama-product-actions .fiama-action-wishlist:hover > button {
+  background: #f5f5f5 !important;
+  color: #555 !important;
+}
+
+
+
+
+/* Fiama product card: keep the photo visible and reveal actions only on hover/focus */
+.ltn__product-item .product-img {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+.ltn__product-item .product-img > a {
+  position: relative;
+  display: block;
+  z-index: 0;
+}
+.ltn__product-item .product-img .ratio {
+  position: relative;
+  overflow: hidden;
+}
+.ltn__product-item .product-img .ratio > img {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  z-index: 0;
+}
+.ltn__product-item .product-hover-action-2 {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  top: auto;
+  z-index: 3;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transform: translateY(12px);
+  transition: opacity .25s ease, transform .25s ease, visibility .25s ease;
+}
+.ltn__product-item:hover .product-hover-action-2,
+.ltn__product-item:focus-within .product-hover-action-2 {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transform: translateY(0);
+}
+.ltn__product-item .fiama-product-actions {
+  display: grid !important;
+  grid-template-columns: 50px minmax(90px, 1fr) 50px !important;
+  gap: 5px !important;
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  list-style: none;
+}
+.ltn__product-item .fiama-product-actions > li {
+  min-width: 0;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+.ltn__product-item .fiama-product-actions > li > a,
+.ltn__product-item .fiama-product-actions > li > button {
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 50px;
+  border: 0;
+  background: #f5f5f5;
+  color: #555;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background .2s ease, color .2s ease;
+}
+.ltn__product-item .fiama-product-actions .fiama-action-cart > button {
+  background: #c0c0c0;
+  color: #fff;
+}
+.ltn__product-item .fiama-product-actions > li:hover > a,
+.ltn__product-item .fiama-product-actions > li:hover > button {
+  background: #e55472;
+  color: #fff;
+}
+@media (hover: none) {
+  .ltn__product-item .product-hover-action-2 {
+    position: relative;
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: none;
+    margin-top: 8px;
+  }
+}
+/* Desktop navigation dropdowns open on hover; click/tap behavior remains available */
+@media (min-width: 992px) and (hover: hover) {
+  .ltn__main-menu .nav-item.dropdown:hover > .dropdown-menu,
+  .ltn__main-menu .nav-item.dropdown:focus-within > .dropdown-menu {
+    display: block;
+    opacity: 1;
+    visibility: visible;
+  }
+}
+.ltn__footer-area a { transition: color .2s ease, background-color .2s ease; }
+.ltn__footer-area a:hover,
+.ltn__footer-area a:focus-visible { color: var(--ltn__secondary-color, #e55472); }
+
+.fiama-shop-other-pages a {
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 13px;
+  border: 1px solid #e8e8e8;
+  border-radius: 3px;
+  color: #555;
+  text-decoration: none;
+  transition: color .2s ease, background .2s ease, border-color .2s ease;
+}
+.fiama-shop-other-pages a:hover,
+.fiama-shop-other-pages a:focus-visible {
+  color: #fff;
+  background: #e55472;
+  border-color: #e55472;
+}
+
+/* Final Fiama page-specific polish */
+.fiama-portfolio-media { position: relative; isolation: isolate; }
+.fiama-portfolio-media > img { transition: transform .45s ease; }
+.fiama-portfolio-media:hover > img { transform: scale(1.08); }
+.fiama-portfolio-overlay { position:absolute; inset:0; z-index:2; display:flex; flex-direction:column; align-items:center; justify-content:center; padding:20px; text-align:center; color:#fff; background:rgba(25,25,25,.72); opacity:0; visibility:hidden; transition:opacity .3s ease, visibility .3s ease; }
+.fiama-portfolio-media:hover .fiama-portfolio-overlay,
+.fiama-portfolio-media:focus-within .fiama-portfolio-overlay { opacity:1; visibility:visible; }
+.fiama-portfolio-overlay h3 { color:#fff; font-size:20px; margin:12px 0 6px; }
+.fiama-portfolio-overlay p { color:#fff; margin:0; font-size:13px; }
+.fiama-portfolio-overlay-icon { display:flex; align-items:center; justify-content:center; width:42px; height:42px; border-radius:50%; color:#fff; border:1px solid rgba(255,255,255,.75); }
+.fiama-brand-logo { min-height:95px; }
+.fiama-brand-logo img { display:block; max-width:100%; max-height:62px; width:auto; height:auto; object-fit:contain; }
+.ltn__contact-address-icon { display:flex; justify-content:center; align-items:center; }
+.ltn__contact-address-icon svg { width:26px; height:26px; color:#333; transition:all .25s ease; }
+.ltn__contact-address-item:hover .ltn__contact-address-icon { width:54px; height:54px; margin:0 auto 12px; border-radius:12px; background:#e55472; }
+.ltn__contact-address-item:hover .ltn__contact-address-icon svg { color:#fff; }
+.ltn__contact-message-area .contact-form-box { background:#fff; }
+.ltn__contact-message-area .theme-btn-1 { background:#e55472; color:#fff; border:1px solid #e55472; transition:all .25s ease; }
+.ltn__contact-message-area .theme-btn-1:hover { background:#fff; color:#e55472; }
+.ltn__faq-inner .accordion-item { margin-bottom:15px; border:1px solid #e5e5e5; border-radius:4px; overflow:hidden; }
+.ltn__faq-inner .accordion-button { font-weight:600; padding:18px 22px; background:#fff; box-shadow:none; }
+.ltn__faq-inner .accordion-button:not(.collapsed) { color:#e55472; background:#fff; }
+.ltn__faq-inner .accordion-body { padding:20px 22px; color:#666; }
+.home-one-carousel .slide-item-info-inner { animation:fiamaHeroRise .8s ease both; animation-delay:.25s; }
+@keyframes fiamaHeroRise { from { opacity:0; transform:translateY(28px); } to { opacity:1; transform:translateY(0); } }
+.ltn__product-item .product-img { position:relative; }
+.ltn__product-item .product-hover-action-2 { z-index:5; opacity:0; visibility:hidden; transition:opacity .25s ease, visibility .25s ease; }
+.ltn__product-item:hover .product-hover-action-2,
+.ltn__product-item:focus-within .product-hover-action-2 { opacity:1; visibility:visible; }
+@media (hover:none) { .ltn__product-item .product-hover-action-2 { opacity:1; visibility:visible; } }

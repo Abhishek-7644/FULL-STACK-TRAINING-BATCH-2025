@@ -1,0 +1,106 @@
+
+/* FAQ Accordion */
+.fiama-faq-item {
+  border: 1px solid #e5e5e5;
+  margin-bottom: 15px;
+  border-radius: 0 !important;
+  overflow: hidden;
+}
+
+.fiama-faq-item .accordion-button {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 20px 22px;
+  background: #fff;
+  color: #071c1f;
+  font-size: 16px;
+  font-weight: 600;
+  box-shadow: none;
+}
+
+/* Remove Bootstrap default arrow */
+.fiama-faq-item .accordion-button::after {
+  display: none !important;
+}
+
+.fiama-faq-item .accordion-button:not(.collapsed) {
+  background: #fff;
+  color: #e55472;
+  box-shadow: none;
+}
+
+.fiama-faq-question {
+  flex: 1;
+}
+
+/* Plus / Minus icon on right */
+.fiama-faq-toggle-icon {
+  width: 30px;
+  height: 30px;
+  min-width: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #e5e5e5;
+  color: #071c1f;
+  font-size: 17px;
+  transition: all 0.3s ease;
+}
+
+.fiama-faq-item .accordion-button:hover .fiama-faq-toggle-icon,
+.fiama-faq-item .accordion-button:not(.collapsed) .fiama-faq-toggle-icon {
+  background: #e55472;
+  border-color: #e55472;
+  color: #fff;
+}
+
+.fiama-faq-item .accordion-body {
+  padding: 20px 22px;
+  color: #6c757d;
+  line-height: 1.8;
+}
+
+/* YouTube link */
+.fiama-faq-youtube a {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: #e55472;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.fiama-faq-youtube a svg {
+  font-size: 24px;
+}
+
+.fiama-faq-youtube a:hover {
+  color: #071c1f;
+}
+
+@media (max-width: 767px) {
+  .fiama-faq-item .accordion-button {
+    padding: 16px;
+    font-size: 14px;
+  }
+
+  .fiama-faq-item .accordion-body {
+    padding: 16px;
+  }
+}
+/* FAQ CONTACT US - FIAMA PINK WITH SILVER HOVER */
+.need-support .btn-wrapper a.theme-btn-1 {
+  background-color: #e55472 !important;
+  border-color: #e55472 !important;
+  color: #fff !important;
+  transition: all 0.25s ease;
+}
+.need-support .btn-wrapper a.theme-btn-1:hover {
+  background-color: #c0c0c0 !important;
+  border-color: #c0c0c0 !important;
+  color: #000 !important;
+}

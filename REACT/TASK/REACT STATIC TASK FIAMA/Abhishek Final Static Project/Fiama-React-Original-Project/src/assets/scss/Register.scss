@@ -1,0 +1,275 @@
+
+/* =========================================
+   FIAMA REGISTER PAGE
+========================================= */
+
+.fiama-register-page {
+  width: 100%;
+  background: #ffffff;
+  color: #071c1f;
+}
+
+/* BREADCRUMB */
+
+.fiama-register-page .ltn__breadcrumb-area {
+  background: #f7f7f7;
+  padding: 35px 0;
+  margin: 0;
+}
+
+.fiama-register-page .ltn__page-title {
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #071c1f;
+  margin-bottom: 8px;
+}
+
+.fiama-register-page .ltn__breadcrumb-list ul {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.fiama-register-page .ltn__breadcrumb-list li {
+  font-size: 13px;
+  color: #071c1f;
+}
+
+.fiama-register-page .ltn__breadcrumb-list a {
+  color: #071c1f;
+  text-decoration: none;
+}
+
+.fiama-register-page .ltn__breadcrumb-list a:hover {
+  color: #e55472;
+}
+
+/* REGISTER AREA */
+
+.fiama-register-page .ltn__login-area {
+  padding: 85px 0 70px;
+  background: #ffffff;
+}
+
+/* HEADING */
+
+.fiama-register-page .section-title-area {
+  margin-bottom: 45px;
+}
+
+.fiama-register-page .section-title-area h1 {
+  font-size: 32px;
+  line-height: 1.25;
+  font-weight: 500;
+  color: #071c1f;
+  margin-bottom: 16px;
+}
+
+.fiama-register-page .section-title-area p {
+  font-size: 14px;
+  line-height: 1.9;
+  color: #777777;
+  margin-bottom: 0;
+}
+
+/* FORM CONTAINER */
+
+.fiama-register-page .fiama-register-inner {
+  width: 100%;
+  padding: 0 15px;
+}
+
+.fiama-register-page .ltn__form-box {
+  width: 100%;
+}
+
+/* INPUTS */
+
+.fiama-register-page .ltn__form-box .form-control {
+  width: 100%;
+  height: 45px;
+  padding: 8px 20px;
+  margin-bottom: 15px;
+
+  background: #ffffff;
+  border: 1px solid #eeeeee;
+  border-radius: 0;
+
+  color: #071c1f;
+  font-size: 14px;
+  box-shadow: none;
+  transition: border-color 0.25s ease;
+}
+
+.fiama-register-page .ltn__form-box .form-control::placeholder {
+  color: #999999;
+  opacity: 1;
+}
+
+.fiama-register-page .ltn__form-box .form-control:focus {
+  border-color: #e55472;
+  box-shadow: none;
+  outline: none;
+}
+
+/* VALIDATION */
+
+.fiama-register-page .invalid-feedback {
+  display: block;
+  font-size: 13px;
+  color: #dc3545;
+  margin-top: -8px;
+  margin-bottom: 12px;
+}
+
+/* CHECKBOXES */
+
+.fiama-register-page .fiama-register-checkbox {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 18px;
+
+  color: #777777;
+  font-size: 13px;
+  line-height: 1.8;
+  cursor: pointer;
+}
+
+.fiama-register-page .fiama-register-checkbox input {
+  width: 15px;
+  height: 15px;
+  flex-shrink: 0;
+  margin-top: 4px;
+  accent-color: #e55472;
+  cursor: pointer;
+}
+
+/* CREATE ACCOUNT BUTTON */
+
+.fiama-register-page .fiama-register-button {
+  margin-top: 25px;
+  text-align: left;
+}
+
+.fiama-register-page .fiama-register-button .theme-btn-1 {
+  width: 50%;
+  min-height: 44px;
+  padding: 10px 20px;
+  margin-left: 0;
+  margin-right: auto;
+
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+
+  background: #e55472;
+  border: 1px solid #e55472;
+  border-radius: 0;
+
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+
+  transition: all 0.3s ease;
+}
+
+.fiama-register-page .fiama-register-button .theme-btn-1:hover {
+  background: #071c1f;
+  border-color: #071c1f;
+  color: #ffffff;
+}
+
+/* AGREEMENT */
+
+.fiama-register-page .fiama-register-agreement {
+  margin-top: 25px;
+}
+
+.fiama-register-page .fiama-register-agreement p {
+  font-size: 13px;
+  line-height: 1.8;
+  color: #777777;
+  margin-bottom: 8px;
+}
+
+.fiama-register-page .fiama-register-agreement a {
+  color: #777777;
+  text-decoration: none;
+  transition: color 0.25s ease;
+}
+
+.fiama-register-page .fiama-register-agreement a:hover {
+  color: #e55472;
+}
+
+/* ALREADY HAVE ACCOUNT */
+
+.fiama-register-page .fiama-register-agreement .go-to-btn {
+  margin-top: 25px;
+}
+
+.fiama-register-page .fiama-register-agreement .go-to-btn a {
+  font-size: 13px;
+  font-weight: 500;
+  color: #071c1f;
+}
+
+.fiama-register-page .fiama-register-agreement .go-to-btn a:hover {
+  color: #e55472;
+}
+
+/* BRAND LOGOS */
+
+.fiama-register-page .fiama-register-brands {
+  margin-top: 25px;
+  padding-bottom: 25px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 991px) {
+  .fiama-register-page .ltn__login-area {
+    padding: 60px 0 55px;
+  }
+
+  .fiama-register-page .section-title-area {
+    margin-bottom: 35px;
+  }
+}
+
+@media (max-width: 575px) {
+  .fiama-register-page .ltn__breadcrumb-area {
+    padding: 25px 0;
+  }
+
+  .fiama-register-page .ltn__login-area {
+    padding: 45px 0;
+  }
+
+  .fiama-register-page .section-title-area h1 {
+    font-size: 27px;
+  }
+
+  .fiama-register-page .fiama-register-inner {
+    padding: 0;
+  }
+
+  .fiama-register-page .ltn__form-box .form-control {
+    height: 45px;
+  }
+
+  .fiama-register-page .fiama-register-button .theme-btn-1 {
+    width: 50%;
+  }
+
+  .fiama-register-page .fiama-register-brands {
+    margin-top: 10px;
+  }
+}

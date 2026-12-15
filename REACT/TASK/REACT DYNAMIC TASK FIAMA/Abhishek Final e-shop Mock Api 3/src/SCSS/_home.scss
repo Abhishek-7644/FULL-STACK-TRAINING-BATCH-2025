@@ -1,0 +1,840 @@
+@use "variables" as v;
+/* =========================
+   HERO SECTION
+========================= */
+.hero-section {
+  position: relative;
+  min-height: 590px;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(255, 249, 246, 0.94) 0%,
+    rgba(255, 249, 246, 0.78) 42%,
+    rgba(255, 249, 246, 0.08) 100%
+  );
+}
+.hero-content {
+  position: relative;
+  z-index: 1;
+}
+.hero-copy {
+  max-width: 550px;
+  padding: 75px 0;
+}
+.hero-copy .eyebrow {
+  color: v.$rose-dark;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+.hero-copy h1 {
+  color: v.$ink;
+  font-family: v.$heading;
+  font-size: clamp(44px, 5.5vw, 72px);
+  font-weight: 500;
+  line-height: 1.08;
+  margin: 16px 0 22px;
+}
+.hero-copy p {
+  max-width: 410px;
+  color: v.$muted;
+  font-size: 15px;
+  line-height: 1.9;
+  margin-bottom: 28px;
+}
+.hero-dots {
+  position: absolute;
+  left: 12px;
+  bottom: 28px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.hero-dots button {
+  width: 9px;
+  height: 9px;
+  border: 0;
+  border-radius: 50%;
+  background: #c9aaa7;
+  padding: 0;
+  transition: 0.3s ease;
+}
+.hero-dots button:hover,
+.hero-dots button.active {
+  background: v.$rose-dark;
+  transform: scale(1.35);
+}
+/* =========================
+   SERVICE BENEFITS
+========================= */
+.service-strip {
+  padding: 28px 0;
+  background: #fbf7f5;
+  border-bottom: 1px solid #f0e9e6;
+}
+.service-strip .row {
+  align-items: center;
+}
+.service-strip .row > [class*="col-"] {
+  padding: 10px 22px;
+  border-right: 1px solid #e9dfdc;
+}
+.service-strip .row > [class*="col-"]:last-child {
+  border-right: 0;
+}
+.service-strip b,
+.service-strip span {
+  display: block;
+}
+.service-strip b {
+  color: v.$ink;
+  font-family: v.$heading;
+  font-size: 17px;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+.service-strip span {
+  color: #888;
+  font-size: 11px;
+  line-height: 1.6;
+}
+/* =========================
+   SECTION HEADINGS
+========================= */
+.section-space {
+  padding: 82px 0;
+}
+.section-space.bg-soft {
+  background: #fbf8f6;
+}
+.section-heading {
+  max-width: 650px;
+  margin: 0 auto 42px;
+  text-align: center;
+}
+.section-heading .eyebrow {
+  display: inline-block;
+  color: v.$rose-dark;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  margin-bottom: 12px;
+}
+.section-heading h2 {
+  color: v.$ink;
+  font-family: v.$heading;
+  font-size: clamp(31px, 3.5vw, 43px);
+  font-weight: 500;
+  line-height: 1.2;
+  margin: 0 0 13px;
+}
+.section-heading p {
+  color: #888;
+  font-size: 13px;
+  line-height: 1.8;
+  margin: 0;
+}
+/* =========================
+   CATEGORY TILES
+========================= */
+.category-tile {
+  display: block;
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 1 / 1;
+  background: #f7f1ee;
+  color: v.$ink;
+}
+.category-tile img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  transition: transform 0.65s ease;
+}
+.category-tile:hover img {
+  transform: scale(1.08);
+}
+.category-tile span {
+  position: absolute;
+  left: 12px;
+  right: 12px;
+  bottom: 12px;
+  padding: 14px 10px;
+  background: rgba(255, 255, 255, 0.94);
+  color: v.$ink;
+  text-align: center;
+  font-family: v.$heading;
+  font-size: 17px;
+  transition: 0.3s ease;
+}
+.category-tile:hover span {
+  background: v.$rose-dark;
+  color: #fff;
+}
+/* =========================
+   PROMO BANNER
+   Existing background image is preserved
+========================= */
+.home-promo {
+  position: relative;
+  padding: 105px 0;
+  background: linear-gradient(110deg, #f9eeeb, #f5e8e5);
+}
+.home-promo > .container > div {
+  max-width: 540px;
+}
+.home-promo .eyebrow {
+  color: v.$rose-dark;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+}
+.home-promo h2 {
+  color: v.$ink;
+  font-family: v.$heading;
+  font-size: clamp(36px, 4vw, 52px);
+  font-weight: 500;
+  margin: 14px 0;
+}
+.home-promo p {
+  max-width: 400px;
+  color: #6f6663;
+  font-size: 14px;
+  line-height: 1.8;
+  margin-bottom: 25px;
+}
+/* =========================
+   DISCOVER / EDITORIAL CARDS
+========================= */
+.news-card {
+  display: block;
+  height: 100%;
+  overflow: hidden;
+  padding-bottom: 22px;
+  background: #fff;
+  color: v.$ink;
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease;
+}
+.news-card:hover {
+  color: v.$ink;
+  transform: translateY(-6px);
+  box-shadow: 0 14px 35px rgba(45, 31, 27, 0.08);
+}
+.news-card img {
+  width: 100%;
+  height: 245px;
+  display: block;
+  object-fit: cover;
+  margin-bottom: 20px;
+  transition: transform 0.6s ease;
+}
+.news-card:hover img {
+  transform: scale(1.035);
+}
+.news-card small,
+.news-card h4,
+.news-card > span {
+  margin-left: 20px;
+  margin-right: 20px;
+}
+.news-card small {
+  display: block;
+  color: v.$rose-dark;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+.news-card h4 {
+  color: v.$ink;
+  font-family: v.$heading;
+  font-size: 19px;
+  font-weight: 500;
+  line-height: 1.45;
+  margin-top: 10px;
+  margin-bottom: 12px;
+}
+.news-card > span {
+  display: inline-block;
+  color: v.$rose-dark;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  transition: color 0.25s ease;
+}
+.news-card:hover > span {
+  color: v.$ink;
+}
+/* =========================
+   BRAND STRIP
+========================= */
+.brand-strip {
+  padding: 32px 0;
+  background: #fff;
+  border-top: 1px solid #eee7e4;
+  border-bottom: 1px solid #eee7e4;
+}
+.brand-strip .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 22px;
+  flex-wrap: wrap;
+}
+.brand-strip span {
+  color: #aaa09d;
+  font-family: v.$heading;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  transition: color 0.25s ease;
+}
+.brand-strip span:hover {
+  color: v.$rose-dark;
+}
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 991px) {
+  .hero-section {
+    min-height: 520px;
+  }
+  .service-strip .row > [class*="col-"]:nth-child(2) {
+    border-right: 0;
+  }
+  .service-strip .row > [class*="col-"] {
+    padding: 12px 18px;
+  }
+  .news-card img {
+    height: 210px;
+  }
+}
+@media (max-width: 767px) {
+  .hero-section {
+    min-height: 470px;
+    background-position: 60% center;
+  }
+  .hero-overlay {
+    background: rgba(255, 249, 246, 0.82);
+  }
+  .hero-copy {
+    padding: 55px 12px 75px;
+  }
+  .hero-copy h1 {
+    font-size: 43px;
+  }
+  .hero-copy p {
+    font-size: 13px;
+  }
+  .hero-dots {
+    left: 24px;
+    bottom: 25px;
+  }
+  .service-strip {
+    padding: 18px 0;
+  }
+  .service-strip .row > [class*="col-"] {
+    border-right: 0;
+    border-bottom: 1px solid #e9dfdc;
+    padding: 13px 18px;
+    text-align: left;
+  }
+  .service-strip .row > [class*="col-"]:last-child {
+    border-bottom: 0;
+  }
+  .section-space {
+    padding: 58px 0;
+  }
+  .section-heading {
+    margin-bottom: 30px;
+  }
+  .section-heading h2 {
+    font-size: 31px;
+  }
+  .category-tile span {
+    left: 7px;
+    right: 7px;
+    bottom: 7px;
+    padding: 10px 6px;
+    font-size: 14px;
+  }
+  .home-promo {
+    padding: 70px 0;
+    background-position: 58% center;
+  }
+  .home-promo h2 {
+    font-size: 36px;
+  }
+  .news-card img {
+    height: 170px;
+    margin-bottom: 14px;
+  }
+  .news-card small,
+  .news-card h4,
+  .news-card > span {
+    margin-left: 13px;
+    margin-right: 13px;
+  }
+  .news-card h4 {
+    font-size: 16px;
+  }
+  .brand-strip .container {
+    justify-content: center;
+    gap: 16px 25px;
+  }
+  .brand-strip span {
+    font-size: 13px;
+  }
+}
+/* =========================================
+   FIAMA HOME PAGE SECTIONS
+========================================= */
+.fiama-service-strip {
+  padding: 27px 0;
+  background: #fff;
+  border-bottom: 1px solid #eee8e6;
+}
+.service-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 13px;
+  min-height: 48px;
+}
+.service-item > svg {
+  color: #e55472;
+  font-size: 25px;
+  flex-shrink: 0;
+}
+.service-item b,
+.service-item span {
+  display: block;
+}
+.service-item b {
+  color: #383233;
+  font-family: v.$heading;
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+.service-item span {
+  color: #999;
+  font-size: 10px;
+}
+.fiama-promo-card,
+.fiama-wide-banner {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  background: #f7efed;
+  color: #383233;
+  text-decoration: none;
+}
+.fiama-promo-card {
+  min-height: 260px;
+}
+.fiama-promo-card img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+.fiama-promo-card:hover img,
+.fiama-wide-banner:hover img {
+  transform: scale(1.06);
+}
+.fiama-promo-copy {
+  position: absolute;
+  inset: 0;
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0.88),
+    rgba(255, 255, 255, 0.05)
+  );
+  max-width: 75%;
+}
+.fiama-promo-copy small,
+.fiama-wide-banner small {
+  color: #bd8588;
+  font-size: 10px;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+.fiama-promo-copy h3,
+.fiama-wide-banner h3 {
+  color: #383233;
+  font-family: v.$heading;
+  font-size: 23px;
+  line-height: 1.3;
+  margin: 10px 0 15px;
+}
+.fiama-promo-copy span,
+.fiama-wide-banner span {
+  color: #b9797e;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.7px;
+}
+.fiama-promo-copy span svg,
+.fiama-wide-banner span svg,
+.news-card span svg {
+  margin-left: 5px;
+  font-size: 10px;
+}
+.fiama-wide-banner {
+  min-height: 245px;
+}
+.fiama-wide-banner img {
+  width: 100%;
+  height: 245px;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+.fiama-wide-banner > div {
+  position: absolute;
+  inset: 0;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0.88),
+    rgba(255, 255, 255, 0)
+  );
+  max-width: 78%;
+}
+.fiama-carousel-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+  text-align: left;
+}
+.fiama-carousel-heading > div:first-child {
+  text-align: left;
+}
+.fiama-carousel-controls {
+  display: flex;
+  gap: 8px;
+  flex-shrink: 0;
+  margin-bottom: 8px;
+}
+.fiama-carousel-controls button {
+  width: 38px;
+  height: 38px;
+  border: 1px solid #e8dedd;
+  background: #fff;
+  color: #383233;
+  display: grid;
+  place-items: center;
+  transition: 0.25s ease;
+}
+.fiama-carousel-controls button:hover {
+  background: #e55472;
+  border-color: #e55472;
+  color: #fff;
+}
+.fiama-carousel-window {
+  overflow: hidden;
+  width: 100%;
+}
+.fiama-product-track,
+.fiama-news-track {
+  display: flex;
+  transition: transform 0.55s ease;
+  will-change: transform;
+}
+.fiama-product-slide {
+  flex: 0 0 25%;
+  min-width: 0;
+  padding: 0 12px;
+}
+.fiama-news-slide {
+  flex: 0 0 33.333333%;
+  min-width: 0;
+  padding: 0 12px;
+}
+.fiama-product-track {
+  margin: 0 -12px;
+}
+.fiama-news-track {
+  margin: 0 -12px;
+}
+.fiama-deal-section {
+  padding: 35px 0 65px;
+}
+.fiama-deal-banner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  background: #f8f2ef;
+  min-height: 350px;
+  overflow: hidden;
+}
+.fiama-deal-image {
+  height: 350px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f4eae7;
+}
+.fiama-deal-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+.fiama-deal-copy {
+  padding: 35px 50px;
+}
+.fiama-deal-copy h2 {
+  color: #383233;
+  font-family: v.$heading;
+  font-size: 34px;
+  margin: 10px 0;
+}
+.fiama-deal-copy h3 {
+  color: #bd8588;
+  font-family: v.$heading;
+  font-size: 20px;
+}
+.fiama-deal-copy p {
+  color: #888;
+  font-size: 12px;
+  line-height: 1.8;
+  margin: 12px 0;
+}
+.fiama-deal-price {
+  color: #d94362;
+  font-size: 20px;
+  font-weight: 700;
+  margin: 14px 0;
+}
+.news-card {
+  color: #383233;
+  background: #fff;
+  padding-bottom: 18px;
+  height: 100%;
+}
+.news-card-image {
+  overflow: hidden;
+  background: #f7f0ed;
+  margin-bottom: 16px;
+}
+.news-card img {
+  display: block;
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  transition: transform 0.45s ease;
+}
+.news-card:hover img {
+  transform: scale(1.05);
+}
+.news-card small,
+.news-card h4,
+.news-card > span {
+  margin-left: 18px;
+  margin-right: 18px;
+}
+.news-card small {
+  color: #bd8588;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+.news-card h4 {
+  color: #383233;
+  font-family: v.$heading;
+  font-size: 17px;
+  line-height: 1.4;
+  margin-top: 9px;
+  margin-bottom: 12px;
+}
+.news-card > span {
+  color: #bd8588;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.7px;
+}
+@media (max-width: 991px) {
+  .fiama-product-slide {
+    flex-basis: 33.333333%;
+  }
+  .fiama-deal-copy {
+    padding: 25px;
+  }
+  .fiama-deal-copy h2 {
+    font-size: 28px;
+  }
+}
+@media (max-width: 767px) {
+  .service-item {
+    justify-content: flex-start;
+    padding: 8px 5px;
+  }
+  .service-item > svg {
+    font-size: 21px;
+  }
+  .service-item b {
+    font-size: 12px;
+  }
+  .service-item span {
+    font-size: 9px;
+  }
+  .fiama-promo-card,
+  .fiama-promo-card img {
+    min-height: 210px;
+    height: 210px;
+  }
+  .fiama-promo-copy {
+    padding: 17px;
+  }
+  .fiama-promo-copy h3 {
+    font-size: 18px;
+  }
+  .fiama-wide-banner,
+  .fiama-wide-banner img {
+    min-height: 200px;
+    height: 200px;
+  }
+  .fiama-wide-banner > div {
+    padding: 18px;
+  }
+  .fiama-wide-banner h3 {
+    font-size: 19px;
+  }
+  .fiama-product-slide {
+    flex-basis: 50%;
+    padding: 0 7px;
+  }
+  .fiama-product-track,
+  .fiama-news-track {
+    margin-left: -7px;
+    margin-right: -7px;
+  }
+  .fiama-news-slide {
+    flex-basis: 50%;
+    padding: 0 7px;
+  }
+  .fiama-carousel-heading {
+    align-items: center;
+  }
+  .fiama-carousel-controls button {
+    width: 32px;
+    height: 32px;
+  }
+  .fiama-deal-banner {
+    grid-template-columns: 1fr;
+  }
+  .fiama-deal-image {
+    height: 260px;
+  }
+  .fiama-deal-copy {
+    padding: 25px;
+  }
+  .fiama-deal-copy h2 {
+    font-size: 27px;
+  }
+  .news-card img {
+    height: 170px;
+  }
+}
+@media (max-width: 480px) {
+  .fiama-news-slide {
+    flex-basis: 100%;
+  }
+  .fiama-product-slide {
+    flex-basis: 100%;
+  }
+  .fiama-carousel-heading {
+    align-items: flex-start;
+  }
+  .fiama-carousel-heading h2 {
+    font-size: 24px;
+  }
+  .fiama-carousel-controls {
+    margin-top: 8px;
+  }
+}
+/* Home - Dynamic inline style migration */
+/* Dynamic hero image */
+.hero-section {
+  position: relative;
+}
+.hero-background-image {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+  }
+}
+.hero-section .hero-overlay {
+  z-index: 1;
+}
+.hero-section .hero-content,
+.hero-section .hero-carousel-controls {
+  position: relative;
+  z-index: 2;
+}
+@media (max-width: 767px) {
+  .hero-background-image img {
+    object-position: 60% center;
+  }
+}
+/* Dynamic carousel positions: 0.1% increments */
+@for $offset from 0 through 1000 {
+  .fiama-product-offset-#{$offset} {
+    transform: translateX(-#{$offset * 0.1}%);
+  }
+  .fiama-news-offset-#{$offset} {
+    transform: translateX(-#{$offset * 0.1}%);
+  }
+}
+/* Hero carousel indicators - perfect round dots */
+.hero-section .hero-dots {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.hero-section .hero-dots button {
+  display: block;
+  width: 9px !important;
+  height: 9px !important;
+  min-width: 9px !important;
+  min-height: 9px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 50% !important;
+  aspect-ratio: 1 / 1;
+  background: #c9aaa7;
+}
+.hero-section .hero-dots button.active {
+  background: #e55472 !important;
+  transform: scale(1.35);
+}

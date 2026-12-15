@@ -1,0 +1,500 @@
+
+/* =========================================
+   BLOG CATALOG PAGE
+========================================= */
+
+.blog-catalog-page {
+  width: 100%;
+  background: #fff;
+  overflow: hidden;
+}
+
+.blog-breadcrumb {
+  background: #f7f7f7;
+  padding: 35px 0;
+  margin-bottom: 60px;
+}
+
+.blog-breadcrumb h1 {
+  color: #071c1f;
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.blog-breadcrumb-links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  color: #888;
+  font-size: 14px;
+}
+
+.blog-breadcrumb-links a {
+  color: #555;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.blog-breadcrumb-links a:hover {
+  color: #80b500;
+}
+
+.blog-catalog-section {
+  padding-bottom: 65px;
+}
+
+/* =========================================
+   BLOG POST GRID
+========================================= */
+
+.blog-post-list {
+  display: grid;
+  width: 100%;
+  gap: 35px 30px;
+  align-items: start;
+}
+
+.blog-layout-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.blog-layout-standard,
+.blog-layout-left,
+.blog-layout-right {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.blog-catalog-card {
+  min-width: 0;
+  width: 100%;
+  background: #fff;
+}
+
+.blog-catalog-image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background: #f5f5f5;
+}
+
+.blog-catalog-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.blog-catalog-card:hover .blog-catalog-image img {
+  transform: scale(1.06);
+}
+
+.blog-catalog-content {
+  padding: 17px 0 0;
+}
+
+.blog-catalog-meta {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  color: #999;
+  font-size: 12px;
+  margin-bottom: 12px;
+}
+
+.blog-catalog-meta span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.blog-catalog-meta svg {
+  font-size: 14px;
+}
+
+.blog-catalog-content h2 {
+  font-size: 19px;
+  line-height: 1.4;
+  font-weight: 500;
+  margin: 0 0 13px;
+}
+
+.blog-catalog-content h2 a {
+  color: #071c1f;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.blog-catalog-content h2 a:hover {
+  color: #80b500;
+}
+
+.blog-title-line {
+  display: block;
+  width: 70px;
+  height: 2px;
+  background: #e1a0a7;
+  transition: width 0.3s ease;
+}
+
+.blog-catalog-card:hover .blog-title-line {
+  width: 95px;
+}
+
+/* =========================================
+   SIDEBAR
+========================================= */
+
+.blog-sidebar {
+  width: 100%;
+}
+
+.blog-sidebar-widget {
+  padding: 0 0 30px;
+  margin-bottom: 30px;
+  border-bottom: 1px solid #eee;
+}
+
+.blog-sidebar-widget h4 {
+  color: #071c1f;
+  font-size: 17px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.blog-search-form {
+  display: flex;
+  width: 100%;
+  gap: 0;
+  border: 1px solid #eee;
+}
+
+.blog-search-form .form-control {
+  min-width: 0;
+  height: 48px;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  padding: 10px 15px;
+  font-size: 13px;
+}
+
+.blog-search-form .btn {
+  width: 48px;
+  flex-shrink: 0;
+  border: 0;
+  border-radius: 0;
+  background: #fff;
+  color: #071c1f;
+  transition: all 0.3s ease;
+}
+
+.blog-search-form .btn:hover {
+  background: #80b500;
+  color: #fff;
+}
+
+/* AUTHOR */
+
+.blog-author-widget {
+  text-align: left;
+}
+
+.blog-author-image {
+  width: 100%;
+  max-width: 250px;
+  height: 220px;
+  overflow: hidden;
+  margin-bottom: 15px;
+}
+
+.blog-author-image img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+.blog-author-widget h4 {
+  font-size: 15px;
+  margin-bottom: 5px;
+}
+
+.blog-author-widget p {
+  color: #999;
+  font-size: 12px;
+  margin: 0;
+}
+
+/* RECENT POSTS */
+
+.blog-recent-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.blog-recent-post {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.blog-recent-image {
+  display: block;
+  flex: 0 0 75px;
+  width: 75px;
+  height: 70px;
+  overflow: hidden;
+}
+
+.blog-recent-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.blog-recent-image:hover img {
+  transform: scale(1.1);
+}
+
+.blog-recent-content {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  min-width: 0;
+}
+
+.blog-recent-meta {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #999;
+  font-size: 10px;
+}
+
+.blog-recent-meta svg {
+  font-size: 12px;
+}
+
+.blog-recent-content > a {
+  color: #071c1f;
+  font-size: 12px;
+  line-height: 1.5;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.blog-recent-content > a:hover {
+  color: #80b500;
+}
+
+/* CATEGORIES */
+
+.blog-category-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.blog-category-list li {
+  padding: 8px 0;
+}
+
+.blog-category-list a {
+  color: #777;
+  font-size: 13px;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.blog-category-list a:hover {
+  color: #80b500;
+  padding-left: 4px;
+}
+
+/* TAGS */
+
+.blog-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 8px;
+}
+
+.blog-tags a {
+  color: #777;
+  font-size: 12px;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.blog-tags a::after {
+  content: "/";
+  margin-left: 8px;
+  color: #ccc;
+}
+
+.blog-tags a:hover {
+  color: #80b500;
+}
+
+/* =========================================
+   PAGINATION
+========================================= */
+
+.blog-pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-top: 55px;
+}
+
+.blog-pagination .btn {
+  width: 40px;
+  height: 40px;
+  min-width: 40px;
+  padding: 0;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  border: 1px solid transparent;
+  color: #071c1f;
+  background: transparent;
+  font-size: 13px;
+  transition: all 0.3s ease;
+}
+
+.blog-pagination .btn:hover,
+.blog-pagination .btn-dark {
+  background: #e56b7b;
+  color: #fff;
+  border-color: #e56b7b;
+}
+
+.blog-pagination .btn:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+/* NO SEARCH RESULTS */
+
+.blog-no-results {
+  grid-column: 1 / -1;
+  padding: 35px 15px;
+  text-align: center;
+  color: #777;
+}
+
+/* =========================================
+   BRAND LOGO SECTION
+========================================= */
+
+.blog-brand-section {
+  padding: 35px 0;
+  background: #fafafa;
+  margin-top: 0;
+}
+
+.blog-brand-item {
+  width: 100%;
+  height: 75px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  overflow: hidden;
+}
+
+.blog-brand-item img {
+  display: block;
+  max-width: 100%;
+  max-height: 65px;
+  width: 100%;
+  object-fit: contain;
+  filter: grayscale(100%);
+  opacity: 0.65;
+  transition:
+    transform 0.35s ease,
+    opacity 0.35s ease,
+    filter 0.35s ease;
+}
+
+.blog-brand-item:hover img {
+  transform: scale(1.12);
+  filter: grayscale(0);
+  opacity: 1;
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 991px) {
+  .blog-layout-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .blog-layout-standard,
+  .blog-layout-left,
+  .blog-layout-right {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .blog-sidebar {
+    margin-top: 25px;
+  }
+}
+
+@media (max-width: 767px) {
+  .blog-breadcrumb {
+    padding: 25px 0;
+    margin-bottom: 35px;
+  }
+
+  .blog-breadcrumb h1 {
+    font-size: 23px;
+  }
+
+  .blog-layout-grid,
+  .blog-layout-standard,
+  .blog-layout-left,
+  .blog-layout-right {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .blog-catalog-content h2 {
+    font-size: 18px;
+  }
+
+  .blog-author-image {
+    max-width: 100%;
+  }
+
+  .blog-brand-section {
+    padding: 25px 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .blog-pagination {
+    gap: 5px;
+  }
+
+  .blog-pagination .btn {
+    width: 35px;
+    height: 35px;
+    min-width: 35px;
+  }
+
+  .blog-sidebar-widget {
+    padding-bottom: 22px;
+    margin-bottom: 22px;
+  }
+}

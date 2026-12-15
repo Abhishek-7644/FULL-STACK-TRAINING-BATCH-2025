@@ -1,0 +1,177 @@
+/* Top Products and Latest Collection carousel arrows */
+.fiama-top-products > .container,
+.fiama-news-section > .container {
+  position: relative;
+}
+.fiama-top-products .fiama-carousel-controls,
+.fiama-news-section .fiama-carousel-controls {
+  position: absolute;
+  top: 58%;
+  left: -60px;
+  right: -60px;
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0;
+  margin: 0;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+.fiama-top-products .fiama-carousel-controls button,
+.fiama-news-section .fiama-carousel-controls button {
+  width: 42px;
+  height: 42px;
+  border: 1px solid #eeeeee;
+  border-radius: 50%;
+  background: #ffffff;
+  color: #999999;
+  display: grid;
+  place-items: center;
+  pointer-events: auto;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.25s ease;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+.fiama-top-products:has(.fiama-carousel-window:hover) .fiama-carousel-controls button,
+.fiama-news-section:has(.fiama-carousel-window:hover) .fiama-carousel-controls button,
+.fiama-top-products .fiama-carousel-controls button:hover,
+.fiama-news-section .fiama-carousel-controls button:hover {
+  opacity: 1;
+  visibility: visible;
+}
+.fiama-top-products .fiama-carousel-controls button:hover,
+.fiama-news-section .fiama-carousel-controls button:hover {
+  background: #e55472;
+  border-color: #e55472;
+  color: #fff;
+}
+@media (max-width: 767px) {
+  .fiama-top-products .fiama-carousel-controls,
+  .fiama-news-section .fiama-carousel-controls {
+    padding: 0 8px;
+  }
+  .fiama-top-products .fiama-carousel-controls button,
+  .fiama-news-section .fiama-carousel-controls button {
+    width: 36px;
+    height: 36px;
+    opacity: 1;
+    visibility: visible;
+  }
+}
+/* Home hero slider arrows */
+.hero-section {
+  position: relative;
+}
+.hero-carousel-controls {
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 22px;
+  pointer-events: none;
+}
+.hero-carousel-controls button {
+  width: 44px;
+  height: 44px;
+  border: 1px solid #e8dedd;
+  border-radius: 50%;
+  background: #fff;
+  color: #383233;
+  display: grid;
+  place-items: center;
+  pointer-events: auto;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.25s ease;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+.hero-section:hover .hero-carousel-controls button {
+  opacity: 1;
+  visibility: visible;
+}
+.hero-carousel-controls button:hover {
+  background: #e55472;
+  border-color: #e55472;
+  color: #fff;
+}
+@media (max-width: 767px) {
+  .hero-carousel-controls {
+    padding: 0 10px;
+  }
+  .hero-carousel-controls button {
+    width: 36px;
+    height: 36px;
+    opacity: 1;
+    visibility: visible;
+  }
+}
+
+
+
+
+
+
+
+/* Hero slider: rounded carousel arrows */
+.hero-section .hero-carousel-controls button {
+  width: 42px !important;
+  height: 42px !important;
+  min-width: 42px;
+  border: 1px solid #eeeeee !important;
+  border-radius: 50% !important;
+  background: #ffffff !important;
+  color: #999999 !important;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  transition: all 0.25s ease;
+}
+.hero-section .hero-carousel-controls button:hover {
+  background: #ffffff !important;
+  border-color: #dddddd !important;
+  color: #555555 !important;
+}
+/* Hero carousel arrows spacing fix */
+.hero-section .hero-carousel-controls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.hero-section .hero-carousel-controls button {
+  flex: 0 0 42px;
+  width: 42px;
+  height: 42px;
+  min-width: 42px;
+  padding: 0;
+  border-radius: 50% !important;
+}
+/* Hero arrows: opposite left and right corners */
+.hero-section {
+  position: relative;
+}
+.hero-section .hero-carousel-controls {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 18px;
+  pointer-events: none;
+  z-index: 5;
+}
+.hero-section .hero-carousel-controls button {
+  pointer-events: auto;
+  flex: 0 0 42px;
+}
+@media (max-width: 767px) {
+  .hero-section .hero-carousel-controls {
+    padding: 0 12px;
+  }
+}

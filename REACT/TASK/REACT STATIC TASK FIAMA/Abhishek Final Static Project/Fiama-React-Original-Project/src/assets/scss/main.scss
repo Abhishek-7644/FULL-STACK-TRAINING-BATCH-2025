@@ -1,0 +1,25 @@
+﻿// FIAMA CENTRAL SCSS FILE
+// Global styles first
+@use "./index";
+// Component styles
+@use "./BrandLogosection";
+@use "./Footer";
+@use "./ProductCard";
+@use "./CartSidebar";
+// Page styles
+@use "./About";
+@use "./Account";
+@use "./Login";
+@use "./Register";
+@use "./Blog";
+@use "./faq";
+@use "./Locations";
+@use "./portfolio";
+@use "./ProductDetails";
+@use "./Shop";
+@use "./Cart";
+@use "./Checkout";
+@use "./Wishlist";
+// Empty/optional stylesheets
+@use "./custom";
+@use "./App";

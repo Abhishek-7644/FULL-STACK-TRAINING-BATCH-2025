@@ -1,0 +1,79 @@
+h1,
+h2,
+h3,
+h4,
+h5 {
+  font-family: "Playfair Display", Georgia, serif;
+  color: #292526;
+}
+p {
+  color: #777;
+  line-height: 1.85;
+}
+.section-space {
+  padding-top: 78px;
+  padding-bottom: 85px;
+}
+.bg-soft {
+  background: #fbf7f5;
+}
+.eyebrow {
+  display: block;
+  color: #d94362;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+.section-heading {
+  text-align: center;
+  margin: 0 auto 42px;
+  max-width: 580px;
+}
+.section-heading h2,
+.editorial-title {
+  font-size: 38px;
+  margin-bottom: 12px;
+}
+.page-heading {
+  background: #faf6f4;
+  padding: 48px 0 38px;
+  text-align: center;
+}
+.page-heading h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+.breadcrumb {
+  justify-content: center;
+  margin: 0;
+}
+.breadcrumb-item,
+.breadcrumb-item a {
+  font-size: 12px;
+  color: #888;
+}
+.breadcrumb-item.active {
+  color: #d94362;
+}
+/* GLOBAL BREADCRUMB FIX */
+.breadcrumb {
+  --bs-breadcrumb-divider: ">";
+  justify-content: center;
+  margin: 0;
+}
+.breadcrumb-item,
+.breadcrumb-item a,
+.breadcrumb-item.active {
+  color: #111 !important;
+  font-size: 12px;
+  text-decoration: none;
+}
+.breadcrumb-item + .breadcrumb-item::before {
+  content: ">" !important;
+  color: #111 !important;
+  background: none !important;
+}
+.breadcrumb-item a:hover {
+  color: #111 !important;
+}

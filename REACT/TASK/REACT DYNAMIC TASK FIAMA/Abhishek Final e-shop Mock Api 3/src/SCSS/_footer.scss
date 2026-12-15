@@ -1,0 +1,226 @@
+@use "variables" as v;
+.site-footer h5 {
+  font-family: v.$body;
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+.site-footer p {
+  font-size: 12px;
+  max-width: 300px;
+}
+.site-footer a:not(.footer-brand) {
+  display: block;
+  color: #777;
+  font-size: 12px;
+  margin: 0 0 12px;
+}
+.site-footer a:hover {
+  color: v.$rose;
+}
+.footer-bottom {
+  border-top: 1px solid #eadfdb;
+  margin-top: 45px;
+  padding: 18px 0;
+  text-align: center;
+  font-size: 10px;
+  color: #999;
+}
+/* =========================================
+   FIAMA FOOTER - REFERENCE DESIGN
+========================================= */
+.site-footer {
+  background: #262626;
+  color: #999;
+  padding: 48px 0 22px;
+  margin-top: 0;
+  font-family: "DM Sans", Arial, sans-serif;
+}
+.site-footer .fiama-footer-container {
+  max-width: 920px;
+}
+.fiama-footer-main {
+  align-items: flex-start;
+  --bs-gutter-x: 24px;
+  --bs-gutter-y: 24px;
+}
+.site-footer .footer-column {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.site-footer .footer-column h5 {
+  color: #f5f5f5;
+  font-family: "DM Sans", Arial, sans-serif;
+  font-size: 10px;
+  font-weight: 600;
+  line-height: 1.4;
+  text-transform: uppercase;
+  margin: 0 0 22px;
+  white-space: nowrap;
+}
+.site-footer .footer-column > a {
+  display: block;
+  position: relative;
+  color: #929292;
+  font-size: 11px;
+  font-weight: 400;
+  line-height: 1.4;
+  text-decoration: none;
+  margin: 0 0 13px;
+  padding-left: 0;
+  transition: color .2s ease, padding-left .2s ease;
+}
+.site-footer .footer-column > a::before {
+  content: "//";
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: #e84f73;
+  font-weight: 700;
+  opacity: 0;
+  transform: translateX(-7px);
+  transition: opacity .2s ease, transform .2s ease;
+}
+.site-footer .footer-column > a:hover,
+.site-footer .footer-column > a:focus-visible {
+  color: #e84f73;
+  padding-left: 17px;
+}
+.site-footer .footer-column > a:hover::before,
+.site-footer .footer-column > a:focus-visible::before {
+  opacity: 1;
+  transform: translateX(0);
+}
+/* First account link has the reference pink marker */
+.site-footer .fiama-footer-main > div:first-child
+.footer-column > a:first-of-type {
+  color: #e84f73;
+  padding-left: 17px;
+}
+.site-footer .fiama-footer-main > div:first-child
+.footer-column > a:first-of-type::before {
+  opacity: 1;
+  transform: translateX(0);
+}
+/* About shop column */
+.site-footer .footer-about p {
+  color: #929292;
+  font-size: 11px;
+  line-height: 1.65;
+  max-width: 290px;
+  margin: 0 0 15px;
+}
+.site-footer .footer-contact-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 12px;
+  width: 100%;
+}
+.site-footer .footer-contact-list li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #929292;
+  font-size: 10px;
+  line-height: 1.5;
+  margin-bottom: 7px;
+}
+.site-footer .footer-contact-list li > svg {
+  flex: 0 0 12px;
+  color: #aaa;
+  font-size: 11px;
+}
+.site-footer .footer-contact-list li a {
+  color: #929292;
+  text-decoration: none;
+  transition: color .2s ease;
+}
+.site-footer .footer-contact-list li a:hover {
+  color: #e84f73;
+}
+/* Payment icons */
+.site-footer .footer-payment-methods {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-top: 8px;
+}
+.site-footer .footer-payment-methods svg {
+  width: 25px;
+  height: 16px;
+  padding: 2px 3px;
+  background: #bdbdbd;
+  color: #555;
+  border-radius: 2px;
+  font-size: 20px;
+}
+/* Bottom copyright and social icons */
+.site-footer .footer-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  border-top: 1px solid rgba(255,255,255,.10);
+  margin-top: 28px;
+  padding: 15px 0 0;
+  text-align: left;
+  color: #929292;
+  font-size: 10px;
+}
+.site-footer .footer-copyright {
+  color: #929292;
+  font-size: 10px;
+}
+.site-footer .footer-social-links {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+.site-footer .footer-social-links a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #999;
+  font-size: 13px;
+  transition: color .2s ease, transform .2s ease;
+}
+.site-footer .footer-social-links a:hover {
+  color: #e84f73;
+  transform: translateY(-2px);
+}
+/* Responsive */
+@media (max-width: 991px) {
+  .site-footer {
+    padding: 42px 0 20px;
+  }
+  .site-footer .fiama-footer-container {
+    max-width: 720px;
+  }
+  .site-footer .footer-about {
+    margin-top: 12px;
+  }
+}
+@media (max-width: 575px) {
+  .site-footer {
+    padding: 35px 0 18px;
+  }
+  .fiama-footer-main {
+    --bs-gutter-x: 18px;
+    --bs-gutter-y: 25px;
+  }
+  .site-footer .footer-column h5 {
+    margin-bottom: 15px;
+    font-size: 10px;
+  }
+  .site-footer .footer-column > a {
+    font-size: 10px;
+    margin-bottom: 11px;
+  }
+  .site-footer .footer-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+    margin-top: 20px;
+  }
+}

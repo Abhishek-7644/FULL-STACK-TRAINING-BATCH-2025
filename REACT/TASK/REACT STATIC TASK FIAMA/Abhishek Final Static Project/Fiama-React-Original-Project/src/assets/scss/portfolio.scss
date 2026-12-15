@@ -1,0 +1,425 @@
+
+/* =========================================
+   FIAMA PORTFOLIO COMMON CSS
+========================================= */
+
+.fiama-portfolio-page,
+.fiama-portfolio-details {
+  width: 100%;
+}
+
+/* Portfolio cards */
+
+.fiama-portfolio-card {
+  overflow: hidden;
+}
+
+.fiama-portfolio-media {
+  position: relative;
+  overflow: hidden;
+  border-radius: 5px;
+}
+
+.fiama-portfolio-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.fiama-portfolio-card:hover .fiama-portfolio-media img {
+  transform: scale(1.08);
+}
+
+/* Portfolio overlay */
+
+.fiama-portfolio-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  text-align: center;
+  background: rgba(20, 20, 20, 0.78);
+  color: #fff;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(12px);
+  transition: all 0.4s ease;
+}
+
+.fiama-portfolio-card:hover .fiama-portfolio-overlay {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.fiama-portfolio-overlay-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  margin-bottom: 15px;
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  border-radius: 50%;
+  font-size: 21px;
+  transition: all 0.3s ease;
+}
+
+.fiama-portfolio-overlay h3 {
+  margin-bottom: 8px;
+  font-size: 20px;
+  font-weight: 600;
+  color: #fff;
+}
+
+.fiama-portfolio-overlay p {
+  margin-bottom: 15px;
+  font-size: 13px;
+  color: #eee;
+}
+
+.fiama-portfolio-view-link {
+  display: inline-block;
+  padding: 9px 18px;
+  border: 1px solid #fff;
+  color: #fff;
+  text-decoration: none;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  transition: all 0.3s ease;
+}
+
+.fiama-portfolio-view-link:hover {
+  background: #fff;
+  color: #222;
+}
+
+/* Portfolio title links */
+
+.fiama-portfolio-card h2 a {
+  transition: color 0.3s ease;
+}
+
+.fiama-portfolio-card h2 a:hover {
+  color: #e55472 !important;
+}
+
+/* Filter buttons */
+
+.fiama-portfolio-page .btn {
+  transition: all 0.3s ease;
+}
+
+/* Portfolio color circles */
+
+.fiama-portfolio-color {
+  display: inline-block;
+  width: 27px;
+  height: 27px;
+  border: 1px solid #ddd;
+  border-radius: 50%;
+}
+
+.fiama-color-theme {
+  background: #e55472;
+}
+
+.fiama-color-green-2 {
+  background: #78a66a;
+}
+
+.fiama-color-blue-2 {
+  background: #4d8dbb;
+}
+
+.fiama-color-white {
+  background: #fff;
+}
+
+.fiama-color-red {
+  background: #e53935;
+}
+
+.fiama-color-yellow {
+  background: #f5c542;
+}
+
+/* Sidebar links */
+
+.fiama-portfolio-details aside a {
+  transition: color 0.3s ease;
+}
+
+.fiama-portfolio-details aside a:hover {
+  color: #e55472 !important;
+}
+
+/* Brand logo carousel */
+
+.fiama-portfolio-brands {
+  width: 100%;
+  overflow: hidden;
+}
+
+.fiama-brand-logo {
+  width: 100%;
+  height: 75px;
+  padding: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+  transition: all 0.3s ease;
+}
+
+.fiama-brand-logo img {
+  display: block;
+  max-width: 100%;
+  max-height: 55px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.fiama-brand-logo:hover img {
+  transform: scale(1.08);
+}
+
+/* Responsive */
+
+@media (max-width: 767px) {
+  .fiama-portfolio-overlay {
+    padding: 12px;
+  }
+
+  .fiama-portfolio-overlay-icon {
+    width: 38px;
+    height: 38px;
+    margin-bottom: 8px;
+    font-size: 17px;
+  }
+
+  .fiama-portfolio-overlay h3 {
+    font-size: 16px;
+  }
+
+  .fiama-portfolio-overlay p {
+    font-size: 11px;
+    margin-bottom: 8px;
+  }
+
+  .fiama-portfolio-view-link {
+    padding: 6px 12px;
+    font-size: 10px;
+  }
+}
+
+@media (max-width: 575px) {
+  .fiama-portfolio-overlay p {
+    display: none;
+  }
+}
+
+/* ==========================================
+   PORTFOLIO 1 - CLICKABLE HOVER OVERLAY
+========================================== */
+
+.fiama-portfolio-card {
+  overflow: hidden;
+}
+
+.fiama-portfolio-media {
+  position: relative;
+  overflow: hidden;
+  border-radius: 5px;
+}
+
+.fiama-portfolio-media img {
+  transition: transform 0.5s ease;
+}
+
+.fiama-portfolio-card:hover .fiama-portfolio-media img {
+  transform: scale(1.07);
+}
+
+.fiama-portfolio-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(20, 20, 20, 0.78);
+  color: #fff;
+  text-align: center;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(10px);
+  transition: all 0.4s ease;
+  cursor: pointer;
+}
+
+.fiama-portfolio-card:hover .fiama-portfolio-overlay {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.fiama-portfolio-overlay-icon {
+  width: 48px;
+  height: 48px;
+  margin-bottom: 15px;
+  border: 1px solid #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  color: #fff;
+}
+
+.fiama-portfolio-overlay h3 {
+  color: #fff;
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+.fiama-portfolio-overlay p {
+  color: #eee;
+  font-size: 13px;
+  margin-bottom: 15px;
+}
+
+.fiama-portfolio-view-link {
+  padding: 9px 18px;
+  border: 1px solid #fff;
+  color: #fff;
+  font-size: 11px;
+  letter-spacing: 1px;
+  font-weight: 600;
+}
+
+.fiama-portfolio-overlay:hover .fiama-portfolio-view-link {
+  background: #fff;
+  color: #222;
+}
+
+/* Portfolio title button */
+
+.fiama-portfolio-title-button {
+  border: 0;
+  padding: 0;
+  background: transparent;
+  color: #222;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.fiama-portfolio-title-button:hover {
+  color: #e55472;
+}
+
+/* ==========================================
+   PORTFOLIO 2 - CLICKABLE IMAGE
+========================================== */
+
+.fiama-portfolio-image-button {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  padding: 0;
+  border: 0;
+  border-radius: 5px;
+  overflow: hidden;
+  background: #f5f5f5;
+  cursor: pointer;
+}
+
+.fiama-portfolio-image-button img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.fiama-portfolio-image-button:hover img {
+  transform: scale(1.08);
+}
+
+.fiama-portfolio-click-icon {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 55px;
+  height: 55px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #fff;
+  color: #222;
+  font-size: 22px;
+  opacity: 0;
+  transform: translate(-50%, -40%);
+  transition: all 0.3s ease;
+}
+
+.fiama-portfolio-image-button:hover .fiama-portfolio-click-icon {
+  opacity: 1;
+  transform: translate(-50%, -50%);
+}
+
+/* Portfolio popup */
+
+.fiama-portfolio-detail-popup img {
+  max-height: 420px;
+  object-fit: cover;
+}
+
+.fiama-portfolio-detail-popup p {
+  line-height: 1.8;
+}
+
+/* Responsive */
+
+@media (max-width: 767px) {
+  .fiama-portfolio-overlay {
+    padding: 12px;
+  }
+
+  .fiama-portfolio-overlay-icon {
+    width: 38px;
+    height: 38px;
+    font-size: 18px;
+    margin-bottom: 8px;
+  }
+
+  .fiama-portfolio-overlay h3 {
+    font-size: 16px;
+  }
+
+  .fiama-portfolio-overlay p {
+    font-size: 11px;
+    margin-bottom: 8px;
+  }
+
+  .fiama-portfolio-view-link {
+    padding: 6px 12px;
+    font-size: 10px;
+  }
+}

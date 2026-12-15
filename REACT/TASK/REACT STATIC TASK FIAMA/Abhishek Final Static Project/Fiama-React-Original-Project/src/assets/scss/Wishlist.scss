@@ -1,0 +1,246 @@
+
+/* =========================================
+   FIAMA WISHLIST - COMPACT DESIGN
+========================================= */
+
+.ltn__wishlist-area {
+  padding: 45px 0;
+  margin-bottom: 60px;
+}
+
+.ltn__wishlist-area .container {
+  width: 100%;
+  max-width: 1200px;
+}
+
+/* TABLE RESPONSIVE */
+
+.fiama-wishlist-table {
+  width: 100%;
+  overflow-x: auto;
+}
+
+/* TABLE */
+
+.ltn__wishlist-area table {
+  width: 100%;
+  min-width: 850px;
+  margin-bottom: 0;
+  vertical-align: middle;
+  border-collapse: collapse;
+}
+
+/* TABLE HEADER */
+
+.ltn__wishlist-area table thead th {
+  padding: 16px 15px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #071c1f;
+  white-space: nowrap;
+  border-bottom: 1px solid #eeeeee;
+  vertical-align: middle;
+}
+
+/* TABLE ROWS */
+
+.ltn__wishlist-area table tbody td {
+  height: 125px;
+  padding: 14px 15px;
+  font-size: 14px;
+  color: #071c1f;
+  vertical-align: middle;
+  border-bottom: 1px solid #eeeeee;
+}
+
+/* REMOVE COLUMN */
+
+.ltn__wishlist-area .wishlist-remove-column {
+  width: 45px;
+  text-align: center;
+}
+
+/* DELETE X BUTTON */
+
+.fiama-wishlist-remove {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  padding: 0 !important;
+  color: #555555 !important;
+  background: transparent !important;
+  border: none !important;
+  font-size: 19px !important;
+  font-weight: 400;
+  line-height: 1;
+  opacity: 1 !important;
+  cursor: default;
+}
+
+.fiama-wishlist-remove:hover {
+  color: #e55472 !important;
+}
+
+/* PRODUCT IMAGE COLUMN */
+
+.ltn__wishlist-area .wishlist-image-column {
+  width: 110px;
+}
+
+.fiama-wishlist-product-image {
+  display: block;
+  width: 75px !important;
+  height: 80px !important;
+  object-fit: contain;
+  object-position: center;
+  transition: transform 0.3s ease;
+}
+
+.fiama-wishlist-table tbody tr:hover
+.fiama-wishlist-product-image {
+  transform: scale(1.04);
+}
+
+/* PRODUCT NAME */
+
+.wishlist-name-column {
+  min-width: 190px;
+}
+
+.fiama-wishlist-product-name {
+  color: #071c1f;
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none !important;
+  transition: color 0.2s ease;
+}
+
+.fiama-wishlist-product-name:hover {
+  color: #e55472 !important;
+}
+
+/* PRICE */
+
+.wishlist-price-column {
+  min-width: 110px;
+  font-size: 14px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+/* STOCK STATUS */
+
+.wishlist-stock-column {
+  min-width: 120px;
+  white-space: nowrap;
+}
+
+.ltn__wishlist-area .text-success {
+  color: #071c1f !important;
+  font-size: 13px;
+}
+
+/* ADD TO CART - GREY BUTTON */
+
+.wishlist-action-column {
+  min-width: 145px;
+}
+
+.fiama-wishlist-cart-btn {
+  min-width: 115px !important;
+  padding: 9px 13px !important;
+  color: #ffffff !important;
+  background-color: #777777 !important;
+  border: 1px solid #777777 !important;
+  border-radius: 0 !important;
+  font-size: 12px !important;
+  font-weight: 400 !important;
+  line-height: 1.4;
+  white-space: nowrap;
+  opacity: 1 !important;
+  transition: all 0.3s ease;
+}
+
+.fiama-wishlist-cart-btn:hover,
+.fiama-wishlist-cart-btn:focus {
+  color: #ffffff !important;
+  background-color: #e55472 !important;
+  border-color: #e55472 !important;
+}
+
+.fiama-wishlist-cart-btn svg {
+  color: #ffffff !important;
+  font-size: 13px;
+}
+
+/* REMOVE UNDERLINES */
+
+.ltn__wishlist-area table td a {
+  text-decoration: none !important;
+}
+
+/* CONTINUE SHOPPING */
+
+.ltn__wishlist-area .theme-btn-1.btn {
+  text-decoration: none;
+}
+
+/* LESS SPACE BELOW TABLE */
+
+.ltn__wishlist-area .mt-5 {
+  margin-top: 25px !important;
+}
+
+/* BRAND LOGOS */
+
+.ltn__wishlist-area .mt-5:last-child {
+  margin-top: 35px !important;
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 767px) {
+
+  .ltn__wishlist-area {
+    padding: 35px 0;
+  }
+
+  .ltn__wishlist-area table {
+    min-width: 850px;
+  }
+
+  .ltn__wishlist-area table thead th {
+    padding: 13px 12px;
+    font-size: 12px;
+  }
+
+  .ltn__wishlist-area table tbody td {
+    height: 110px;
+    padding: 12px;
+    font-size: 13px;
+  }
+
+  .fiama-wishlist-product-image {
+    width: 65px !important;
+    height: 70px !important;
+  }
+
+  .fiama-wishlist-product-name {
+    font-size: 13px;
+  }
+
+  .fiama-wishlist-cart-btn {
+    min-width: 105px !important;
+    padding: 8px 10px !important;
+    font-size: 11px !important;
+  }
+
+  .fiama-wishlist-remove {
+    font-size: 17px !important;
+  }
+
+}

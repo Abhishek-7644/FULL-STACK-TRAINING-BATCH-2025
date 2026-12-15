@@ -1,0 +1,45 @@
+@use "variables" as v;
+.btn-rose {
+  background: v.$rose;
+  border-color: v.$rose;
+  color: #fff;
+  border-radius: 0;
+  padding: 12px 25px;
+  text-transform: uppercase;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+.btn-rose:hover,
+.btn-rose:focus {
+  background: v.$rose-dark;
+  border-color: v.$rose-dark;
+  color: #fff;
+}
+.btn-outline-rose {
+  border: 1px solid #c0c0c0;
+  background: #c0c0c0;
+  color: #383233;
+  border-radius: 0;
+  padding: 12px 28px;
+  text-transform: uppercase;
+  font-size: 10px;
+  letter-spacing: 1px;
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+.btn-outline-rose:hover,
+.btn-outline-rose:focus-visible {
+  background: #e84f73;
+  border-color: #e84f73;
+  color: #fff;
+}
+/* GLOBAL SQUARE BUTTONS */
+button,
+.btn,
+[role="button"],
+input[type="button"],
+input[type="submit"],
+input[type="reset"],
+.fiama-original-download-btn {
+  border-radius: 0 !important;
+}

@@ -1,0 +1,31 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Legacy Data Migration</title>
+</head>
+<body>
+  <h2>Customer Data Migration</h2>
+  <p>Click below to migrate existing users and orders to Mock API.</p>
+  <button id="migrate">Start Migration</button>
+  <pre id="result">Waiting...</pre>
+  <script type="module">
+    import { migrateLegacyData } from "/src/utils/migrateLegacyData.js";
+    const button = document.getElementById("migrate");
+    const result = document.getElementById("result");
+    button.addEventListener("click", async () => {
+      button.disabled = true;
+      result.textContent = "Migration running...";
+      try {
+        const data = await migrateLegacyData();
+        result.textContent = JSON.stringify(data, null, 2);
+      } catch (error) {
+        result.textContent = "Migration failed: " + error.message;
+      } finally {
+        button.disabled = false;
+      }
+    });
+  </script>
+</body>
+</html>

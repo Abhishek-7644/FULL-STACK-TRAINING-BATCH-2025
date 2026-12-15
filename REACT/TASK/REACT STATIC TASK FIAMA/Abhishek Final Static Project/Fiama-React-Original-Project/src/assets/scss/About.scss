@@ -1,0 +1,554 @@
+
+/* =========================================
+   FIAMA ABOUT PAGE
+========================================= */
+
+.fiama-about-page {
+  width: 100%;
+  overflow: hidden;
+}
+
+/* =========================================
+   FEATURE SERVICES - ONE LINE
+========================================= */
+
+.fiama-about-feature-area {
+  padding: 25px 0;
+}
+
+.fiama-about-feature-wrap {
+  display: flex !important;
+  flex-wrap: nowrap !important;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 22px 20px;
+  border-radius: 5px;
+  background: #f0eafa !important;
+}
+
+.fiama-about-feature-item {
+  display: flex !important;
+  flex: 1 1 0;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-width: 0;
+  padding: 8px 5px;
+}
+
+.fiama-about-feature-item .ltn__feature-icon {
+  flex: 0 0 auto;
+  color: #a15c91;
+}
+
+.fiama-about-feature-item .ltn__feature-info {
+  min-width: 0;
+}
+
+.fiama-about-feature-item .ltn__feature-info h4 {
+  margin-bottom: 5px;
+  font-size: 15px;
+  white-space: nowrap;
+}
+
+.fiama-about-feature-item .ltn__feature-info p {
+  margin-bottom: 0;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+/* =========================================
+   ABOUT INTRO - SOFT PURPLE BACKGROUND
+========================================= */
+
+.fiama-about-intro {
+  position: relative;
+  padding: 65px 0;
+  background: linear-gradient(
+    135deg,
+    #f7f2fb 0%,
+    #eee6f6 50%,
+    #f8f5fb 100%
+  );
+}
+
+.fiama-about-intro-content {
+  position: relative;
+  z-index: 1;
+  max-width: 100%;
+}
+
+.fiama-about-intro .section-subtitle {
+  color: #a15c91;
+}
+
+.fiama-about-intro .section-title {
+  color: #202020;
+}
+
+.fiama-about-intro p {
+  color: #555;
+  line-height: 1.85;
+}
+
+/* =========================================
+   VIDEO SECTION
+========================================= */
+
+.fiama-about-video-area {
+  padding: 15px 0 35px;
+}
+
+.fiama-about-video {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 320px;
+  overflow: hidden;
+}
+
+.fiama-about-video-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.fiama-about-video::after {
+  position: absolute;
+  inset: 0;
+  content: "";
+  background: rgba(0, 0, 0, 0.2);
+}
+
+.fiama-about-video .ltn__video-icon-1 {
+  position: relative;
+  z-index: 2;
+  width: 80px;
+  height: 80px;
+  color: #071c1f;
+  transition: transform 0.3s ease;
+}
+
+.fiama-about-video .ltn__video-icon-1:hover {
+  transform: scale(1.1);
+}
+
+/* =========================================
+   CLIENT SAYS - THREE AVATARS
+========================================= */
+
+.fiama-about-testimonial-area {
+  background: #fff;
+}
+
+.fiama-about-page .about-testimonial-swiper {
+  width: 100%;
+  max-width: 390px;
+  margin: 0 auto 25px;
+  padding: 15px 0;
+  overflow: hidden;
+}
+
+.fiama-about-page .about-testimonial-swiper .swiper-slide {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: auto;
+  cursor: pointer;
+}
+
+.fiama-testimonial-avatar {
+  width: 76px;
+  height: 76px;
+  overflow: hidden;
+  border-radius: 50%;
+  opacity: 0.7;
+  transform: scale(0.82);
+  transition:
+    width 0.35s ease,
+    height 0.35s ease,
+    opacity 0.35s ease,
+    transform 0.35s ease;
+}
+
+.fiama-testimonial-avatar img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.fiama-about-page
+.about-testimonial-swiper
+.swiper-slide-active
+.fiama-testimonial-avatar {
+  width: 100px;
+  height: 100px;
+  opacity: 1;
+  transform: scale(1);
+}
+
+.fiama-testimonial-content {
+  max-width: 760px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.fiama-testimonial-content p {
+  margin-bottom: 24px;
+  color: #555;
+  line-height: 1.8;
+}
+
+.fiama-testimonial-content h5 {
+  margin-bottom: 5px;
+  color: #222;
+}
+
+.fiama-testimonial-content h6 {
+  margin-bottom: 0;
+  color: #666;
+}
+
+/* No arrows on testimonial text or avatar slider */
+.fiama-about-page
+.about-testimonial-swiper
+.swiper-button-prev,
+.fiama-about-page
+.about-testimonial-swiper
+.swiper-button-next {
+  display: none !important;
+}
+
+/* =========================================
+   DEAL OF THE DAY BANNER
+========================================= */
+
+.fiama-deal-banner {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+}
+
+.fiama-deal-banner-image {
+  width: 100%;
+  height: 280px;
+  overflow: hidden;
+}
+
+.fiama-deal-banner-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.fiama-deal-banner:hover .fiama-deal-banner-image img {
+  transform: scale(1.025);
+}
+
+.fiama-deal-banner-content {
+  position: absolute;
+  top: 50%;
+  left: 5%;
+  z-index: 2;
+  width: 48%;
+  transform: translateY(-50%);
+}
+
+.fiama-deal-banner-content span {
+  display: block;
+  margin-bottom: 14px;
+  color: #777;
+  font-size: 15px;
+}
+
+.fiama-deal-banner-content h2 {
+  margin-bottom: 25px;
+  color: #111;
+  font-size: 38px;
+  font-weight: 400;
+  line-height: 1.35;
+}
+
+.fiama-deal-shop-btn {
+  display: inline-block;
+  padding: 12px 35px;
+  border: 0;
+  border-radius: 30px;
+  background: #c65365;
+  color: #fff;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.fiama-deal-shop-btn:hover {
+  background: #071c1f;
+  color: #fff;
+}
+
+/* =========================================
+   LATEST NEWS
+========================================= */
+
+.fiama-about-news-slider {
+  display: grid;
+  grid-template-columns: 38px minmax(0, 1fr) 38px;
+  align-items: center;
+  column-gap: 10px;
+  width: 100%;
+}
+
+.fiama-about-news-content {
+  min-width: 0;
+  width: 100%;
+}
+
+.fiama-about-news .about-news-swiper {
+  width: 100%;
+}
+
+.fiama-about-news .swiper-slide {
+  height: auto;
+}
+
+.fiama-about-news .ltn__blog-item {
+  height: 100%;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.fiama-about-news .ltn__blog-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.08);
+}
+
+/* News images */
+.fiama-about-image-frame {
+  position: relative;
+  width: 100%;
+  height: 220px;
+  overflow: hidden;
+}
+
+.fiama-about-image-frame img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.fiama-about-image-frame:hover img {
+  transform: scale(1.05);
+}
+
+/* News arrows */
+.fiama-about-arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  padding: 0;
+  border: 1px solid #e5e5e5;
+  border-radius: 50%;
+  background: #fff;
+  color: #071c1f;
+  font-size: 18px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  z-index: 2;
+}
+
+.fiama-about-arrow:hover {
+  background: #071c1f;
+  color: #fff;
+  border-color: #071c1f;
+}
+
+.fiama-about-arrow svg {
+  width: 18px;
+  height: 18px;
+}
+
+/* =========================================
+   BRAND LOGOS
+========================================= */
+
+.fiama-about-page .ltn__brand-logo-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.fiama-about-brand-image {
+  display: block;
+  width: 100%;
+  max-width: 160px;
+  max-height: 65px;
+  margin: 0 auto;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.fiama-about-brand-image:hover {
+  transform: scale(1.08);
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 991px) {
+  .fiama-about-feature-wrap {
+    flex-wrap: wrap !important;
+  }
+
+  .fiama-about-feature-item {
+    flex: 0 0 48%;
+    justify-content: flex-start;
+  }
+
+  .fiama-deal-banner-content h2 {
+    font-size: 30px;
+  }
+}
+
+@media (max-width: 575px) {
+  .fiama-about-feature-wrap {
+    gap: 10px;
+    padding: 15px 10px;
+  }
+
+  .fiama-about-feature-item {
+    flex: 0 0 100%;
+    justify-content: flex-start;
+  }
+
+  .fiama-about-feature-item .ltn__feature-info h4 {
+    white-space: normal;
+  }
+
+  .fiama-about-feature-item .ltn__feature-info p {
+    white-space: normal;
+  }
+
+  .fiama-about-intro {
+    padding: 40px 0;
+  }
+
+  .fiama-about-video {
+    min-height: 230px;
+  }
+
+  .fiama-about-page .about-testimonial-swiper {
+    max-width: 290px;
+  }
+
+  .fiama-testimonial-avatar {
+    width: 60px;
+    height: 60px;
+  }
+
+  .fiama-about-page
+  .about-testimonial-swiper
+  .swiper-slide-active
+  .fiama-testimonial-avatar {
+    width: 82px;
+    height: 82px;
+  }
+
+  .fiama-testimonial-content p {
+    font-size: 14px;
+  }
+
+  .fiama-deal-banner-image {
+    height: 210px;
+  }
+
+  .fiama-deal-banner-content {
+    left: 5%;
+    width: 60%;
+  }
+
+  .fiama-deal-banner-content span {
+    margin-bottom: 8px;
+    font-size: 12px;
+  }
+
+  .fiama-deal-banner-content h2 {
+    margin-bottom: 12px;
+    font-size: 21px;
+  }
+
+  .fiama-deal-shop-btn {
+    padding: 9px 22px;
+    font-size: 12px;
+  }
+
+  .fiama-about-news-slider {
+    grid-template-columns: 30px minmax(0, 1fr) 30px;
+    column-gap: 6px;
+  }
+
+  .fiama-about-arrow {
+    width: 30px;
+    height: 30px;
+    font-size: 15px;
+  }
+
+  .fiama-about-arrow svg {
+    width: 15px;
+    height: 15px;
+  }
+}
+/* About page video: use an existing Fiama user-pack background */
+.fiama-about-page .fiama-about-video {
+  background-image: url("/assets/img/user-pack/backgrounds/background-bougainvillea-terrace.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}/* About page Client Says: three existing image thumbnails */
+.fiama-about-page .fiama-about-client-avatars {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  margin: 0 auto 28px;
+}
+.fiama-about-page .fiama-testimonial-avatar {
+  width: 86px;
+  height: 86px;
+  flex: 0 0 86px;
+  border: 3px solid #e83e8c;
+  border-radius: 50%;
+  overflow: hidden;
+  opacity: 1;
+  transform: none;
+}
+.fiama-about-page .fiama-testimonial-avatar img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  border-radius: 50%;
+}
+@media (max-width: 575px) {
+  .fiama-about-page .fiama-about-client-avatars {
+    gap: 10px;
+  }
+  .fiama-about-page .fiama-testimonial-avatar {
+    width: 68px;
+    height: 68px;
+    flex-basis: 68px;
+  }
+}

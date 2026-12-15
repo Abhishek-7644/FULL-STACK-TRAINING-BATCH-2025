@@ -1,0 +1,124 @@
+﻿
+/* =====================================
+   FIAMA MY ACCOUNT - ORIGINAL STYLE
+===================================== */
+
+.fiama-account-page .fiama-account-sidebar {
+  background: #ffffff !important;
+  padding: 0;
+  border: 1px solid #eeeeee;
+  border-radius: 0;
+}
+
+/* SIDEBAR NAVIGATION */
+.fiama-account-page .fiama-account-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0 !important;
+}
+
+/* ALL NAVIGATION LINKS */
+.fiama-account-page .fiama-account-nav-link {
+  width: 100%;
+  min-height: 72px;
+  padding: 18px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  background: #ffffff;
+  color: #777777;
+
+  border: none;
+  border-bottom: 1px solid #eeeeee;
+  border-radius: 0;
+
+  font-size: 16px;
+  font-weight: 400;
+  text-decoration: none;
+
+  transition: all 0.25s ease;
+}
+
+/* NAVIGATION ICONS */
+.fiama-account-page .fiama-account-nav-link svg {
+  font-size: 17px;
+  color: #333333;
+  transition: all 0.25s ease;
+}
+
+/* ACTIVE DASHBOARD */
+.fiama-account-page .fiama-account-nav-link.active {
+  background: #071c1f !important;
+  color: #ffffff !important;
+  border-color: #071c1f;
+}
+
+/* ACTIVE ICON */
+.fiama-account-page .fiama-account-nav-link.active svg {
+  color: #ffffff !important;
+}
+
+/* HOVER */
+.fiama-account-page .fiama-account-nav-link:not(.active):hover {
+  background: #f8f8f8;
+  color: #e55472;
+}
+
+.fiama-account-page .fiama-account-nav-link:not(.active):hover svg {
+  color: #e55472;
+}
+
+/* ACCOUNT CONTENT */
+.fiama-account-page .fiama-account-content {
+  min-height: 250px;
+  padding: 25px;
+  background: #ffffff !important;
+  border: none !important;
+  border-radius: 0 !important;
+  color: #071c1f;
+}
+
+/* CONTENT TEXT */
+.fiama-account-page .fiama-account-content h1,
+.fiama-account-page .fiama-account-content h2,
+.fiama-account-page .fiama-account-content h3,
+.fiama-account-page .fiama-account-content h4,
+.fiama-account-page .fiama-account-content p,
+.fiama-account-page .fiama-account-content strong,
+.fiama-account-page .fiama-account-content label,
+.fiama-account-page .fiama-account-content td,
+.fiama-account-page .fiama-account-content th {
+  color: #071c1f;
+}
+
+.fiama-account-page .fiama-account-content p {
+  line-height: 1.8;
+}
+
+/* CONTENT LINKS */
+.fiama-account-page .fiama-account-content a {
+  color: #e55472;
+  text-decoration: none;
+}
+
+.fiama-account-page .fiama-account-content a:hover {
+  color: #071c1f;
+}
+
+/* RESPONSIVE */
+@media (max-width: 991px) {
+  .fiama-account-page .fiama-account-sidebar {
+    padding: 0;
+  }
+
+  .fiama-account-page .fiama-account-nav-link {
+    min-height: 58px;
+    padding: 15px 18px;
+  }
+
+  .fiama-account-page .fiama-account-content {
+    margin-top: 20px;
+    padding: 15px;
+  }
+}

@@ -1,0 +1,6 @@
+export const SHOP_CONFIG = {
+  VAT_RATE: 0.15,
+  VAT_LABEL: "VAT",
+  SHIPPING_FEE: 8,
+  FREE_SHIPPING_THRESHOLD: 100,
+};

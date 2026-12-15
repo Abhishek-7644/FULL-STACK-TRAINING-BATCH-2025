@@ -1,0 +1,551 @@
+/* =========================================
+   FIAMA PRODUCT DETAILS
+========================================= */
+
+.fiama-product-details {
+  background: #ffffff;
+  color: #071323;
+  font-family: inherit;
+}
+
+/* BREADCRUMB */
+
+.fiama-product-breadcrumb {
+  background: #f7f7f7;
+  text-align: center;
+  padding: 35px 0;
+  margin-bottom: 55px;
+}
+
+.fiama-product-breadcrumb h1 {
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: #071323;
+}
+
+.fiama-product-breadcrumb div div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  font-size: 13px;
+}
+
+.fiama-product-breadcrumb a {
+  color: #071323;
+  text-decoration: none;
+}
+
+.fiama-product-breadcrumb a:hover {
+  color: #e55472;
+}
+
+/* MAIN PRODUCT AREA */
+
+.fiama-product-main {
+  padding-top: 10px;
+  padding-bottom: 65px;
+}
+
+/* THUMBNAILS */
+
+.fiama-product-thumbnails {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.fiama-product-thumb {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  padding: 5px;
+  background: #ffffff;
+  border: 1px solid #eeeeee;
+  overflow: hidden;
+  cursor: pointer;
+  transition: border-color 0.25s ease;
+}
+
+.fiama-product-thumb:hover,
+.fiama-product-thumb.active {
+  border-color: #e55472;
+}
+
+.fiama-product-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+/* MAIN IMAGE */
+
+.fiama-product-main-image {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  background: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.fiama-product-main-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transition: transform 0.35s ease;
+}
+
+.fiama-product-main-image:hover img {
+  transform: scale(1.04);
+}
+
+/* PRODUCT INFORMATION */
+
+.fiama-product-info {
+  padding-left: 12px;
+}
+
+.fiama-product-info h2 {
+  font-size: 25px;
+  font-weight: 500;
+  line-height: 1.35;
+  margin-bottom: 12px;
+  color: #071323;
+}
+
+.fiama-product-price-rating {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 22px;
+  margin-bottom: 22px;
+}
+
+.fiama-product-price {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.fiama-product-price span {
+  color: #e55472;
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.fiama-product-price del {
+  color: #999999;
+  font-size: 14px;
+}
+
+.fiama-product-rating {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: #e5bb42;
+  font-size: 12px;
+}
+
+.fiama-product-rating small {
+  color: #999999;
+  margin-left: 5px;
+  font-size: 11px;
+}
+
+.fiama-product-description {
+  font-size: 13px;
+  line-height: 1.9;
+  color: #777777;
+  margin-bottom: 22px;
+}
+
+.fiama-product-info hr {
+  border-color: #eeeeee;
+  opacity: 1;
+  margin: 22px 0;
+}
+
+/* COLOR */
+
+.fiama-product-option {
+  margin-bottom: 24px;
+}
+
+.fiama-product-option strong {
+  display: block;
+  font-size: 13px;
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+.fiama-color-list {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.fiama-color-list button {
+  width: 20px;
+  height: 20px;
+  padding: 0;
+  border: 2px solid transparent;
+  border-radius: 50%;
+  cursor: pointer;
+  outline: 2px solid transparent;
+  outline-offset: 2px;
+}
+
+.fiama-color-list button.active {
+  outline-color: #e55472;
+}
+
+/* SIZE */
+
+.fiama-size-list {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.fiama-size-list button {
+  padding: 0;
+  border: none;
+  background: transparent;
+  color: #777777;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.fiama-size-list button:hover,
+.fiama-size-list button.active {
+  color: #e55472;
+  font-weight: 600;
+}
+
+/* QUANTITY AND ACTIONS */
+
+.fiama-product-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 28px 0;
+}
+
+.fiama-quantity {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  height: 42px;
+}
+
+.fiama-quantity button {
+  border: none;
+  background: transparent;
+  color: #777777;
+  padding: 5px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.fiama-quantity button:hover {
+  color: #e55472;
+}
+
+.fiama-quantity span {
+  min-width: 25px;
+  text-align: center;
+  font-size: 13px;
+}
+
+.fiama-add-cart-button {
+  min-height: 42px;
+  padding: 11px 22px !important;
+  background: #e55472 !important;
+  border: 1px solid #e55472 !important;
+  border-radius: 0 !important;
+  color: #ffffff !important;
+  font-size: 12px !important;
+  font-weight: 600 !important;
+  transition: all 0.25s ease;
+}
+
+.fiama-add-cart-button svg {
+  margin-right: 8px;
+}
+
+.fiama-add-cart-button:hover {
+  background: #071323 !important;
+  border-color: #071323 !important;
+  color: #ffffff !important;
+}
+
+.fiama-product-wishlist {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: transparent;
+  border: none;
+  color: #777777;
+  font-size: 17px;
+  cursor: pointer;
+}
+
+.fiama-product-wishlist:hover {
+  color: #e55472;
+}
+
+/* SHARE */
+
+.fiama-product-share {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin: 25px 0;
+  font-size: 13px;
+}
+
+.fiama-product-share strong {
+  font-weight: 500;
+}
+
+.fiama-product-share a {
+  color: #888888;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.fiama-product-share a:hover {
+  color: #e55472;
+}
+
+/* PRODUCT META */
+
+.fiama-product-meta p {
+  display: flex;
+  gap: 35px;
+  margin-bottom: 10px;
+  font-size: 12px;
+  color: #888888;
+}
+
+.fiama-product-meta strong {
+  min-width: 40px;
+  font-weight: 500;
+  color: #555555;
+}
+
+.fiama-product-meta a {
+  color: #888888;
+  text-decoration: none;
+}
+
+.fiama-product-meta a:hover {
+  color: #e55472;
+}
+
+/* DESCRIPTION / REVIEW / SHIPPING TABS */
+
+.fiama-product-tabs {
+  padding-top: 35px;
+  padding-bottom: 55px;
+  border-top: 1px solid #eeeeee;
+}
+
+.fiama-detail-tabs {
+  justify-content: center;
+  border-bottom: none !important;
+  gap: 5px;
+}
+
+.fiama-detail-tabs .nav-link {
+  border: none !important;
+  border-radius: 0 !important;
+  background: #071323;
+  color: #ffffff;
+  font-size: 13px;
+  padding: 12px 22px;
+}
+
+.fiama-detail-tabs .nav-link.active {
+  background: #e55472 !important;
+  color: #ffffff !important;
+}
+
+.fiama-tab-content {
+  padding: 30px 0;
+  font-size: 13px;
+  line-height: 1.9;
+  color: #777777;
+}
+
+.fiama-tab-content h3,
+.fiama-tab-content h4 {
+  color: #071323;
+  font-size: 19px;
+  margin-bottom: 18px;
+}
+
+.fiama-review-stars {
+  color: #e5bb42;
+  display: flex;
+  justify-content: center;
+  gap: 4px;
+  margin: 8px 0;
+}
+
+.fiama-review-item {
+  display: flex;
+  gap: 18px;
+  padding: 20px 0;
+  border-bottom: 1px solid #eeeeee;
+}
+
+.fiama-review-item img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.fiama-review-item h6 {
+  color: #071323;
+  margin-bottom: 5px;
+}
+
+.fiama-review-item .fiama-review-stars {
+  justify-content: flex-start;
+}
+
+.fiama-review-item p {
+  margin: 8px 0;
+}
+
+.fiama-tab-content .form-control,
+.fiama-tab-content .form-select {
+  border-radius: 0;
+  min-height: 45px;
+  font-size: 13px;
+}
+
+.fiama-tab-content textarea.form-control {
+  min-height: 110px;
+}
+
+/* RELATED PRODUCTS */
+
+.fiama-related-products {
+  padding-top: 25px;
+  padding-bottom: 65px;
+}
+
+.fiama-related-products > h3 {
+  text-align: center;
+  font-size: 28px;
+  font-weight: 700;
+  text-transform: lowercase;
+  margin-bottom: 35px;
+  color: #071323;
+}
+
+.fiama-related-card {
+  display: block;
+  text-decoration: none;
+  color: #071323;
+}
+
+.fiama-related-card > div {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  background: #f8f8f8;
+  margin-bottom: 15px;
+}
+
+.fiama-related-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.fiama-related-card:hover img {
+  transform: scale(1.06);
+}
+
+.fiama-related-card h6 {
+  text-align: center;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.fiama-related-card:hover h6 {
+  color: #e55472;
+}
+
+/* BRAND LOGOS */
+
+.fiama-product-details .ltn__brand-logo-area {
+  background: #f7f7f7;
+}
+
+.fiama-product-details .ltn__brand-logo-area img {
+  max-height: 65px;
+  width: 100%;
+  object-fit: contain;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 991px) {
+  .fiama-product-info {
+    padding-left: 0;
+    padding-top: 20px;
+  }
+
+  .fiama-product-main {
+    padding-bottom: 40px;
+  }
+}
+
+@media (max-width: 575px) {
+  .fiama-product-breadcrumb {
+    padding: 25px 0;
+    margin-bottom: 30px;
+  }
+
+  .fiama-product-breadcrumb h1 {
+    font-size: 22px;
+  }
+
+  .fiama-product-info h2 {
+    font-size: 21px;
+  }
+
+  .fiama-product-price-rating {
+    gap: 10px;
+  }
+
+  .fiama-product-actions {
+    gap: 8px;
+  }
+
+  .fiama-add-cart-button {
+    padding: 10px 13px !important;
+    font-size: 11px !important;
+  }
+
+  .fiama-detail-tabs .nav-link {
+    padding: 10px 12px;
+    font-size: 11px;
+  }
+
+  .fiama-related-products > h3 {
+    font-size: 23px;
+  }
+}
